@@ -5,6 +5,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { isHiddenCardPath } from "./hidden-cards.mjs";
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const cardGameDir = process.argv[2] ?? "E:/card-game";
 const cardsDir = path.join(cardGameDir, "resources", "cards");
@@ -145,7 +147,8 @@ function parseCard(filePath) {
 
 	const isToken = fields.is_token === "true";
 	const arenaOnly = fields.arena_only === "true";
-	if (isToken || arenaOnly) return null;
+	// Race réservée à une extension à venir : voir hidden-cards.mjs.
+	if (isToken || arenaOnly || isHiddenCardPath(filePath)) return null;
 
 	const subResources = parseSubResources(text);
 	const keywords = [];

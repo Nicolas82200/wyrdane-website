@@ -54,6 +54,10 @@ type GameCardInfo = { path: string; keywords: string[] };
 const GAME_CARDS = gameCards as Record<string, GameCardInfo>;
 const NAME_BY_PATH = new Map(Object.entries(GAME_CARDS).map(([name, info]) => [info.path, name]));
 
+// Libellés de race, tels que les renvoie /api/cards, des cartes masquées du
+// site tant que leur extension n'est pas annoncée.
+const HIDDEN_RACES = ["Artefact"];
+
 type SortMode = "" | "cost" | "name" | "rarity";
 type HoverState = {
 	card: CardData;
@@ -203,7 +207,13 @@ export default function DeckBuilder() {
 					api.get<{ id: number; name: string }[]>("/api/decks"),
 				]);
 				if (cancelled) return;
-				setCards(cardsRes.data);
+				// Les cartes d'une race réservée à une extension à venir sont
+				// bien en base — le jeu en a besoin pour la collection et la
+				// validation de deck — mais elles n'ont rien à faire ici. Le
+				// filtrage est côté client parce que /api/cards sert les deux
+				// deck builders, celui du jeu compris. Même liste que
+				// HIDDEN_CARD_DIRS dans scripts/hidden-cards.mjs.
+				setCards(cardsRes.data.filter((card) => !HIDDEN_RACES.includes(card.race)));
 				setOwned(new Map(collectionRes.data.map((c) => [c.id, c.quantity])));
 				setBalance(balanceRes.data.balance);
 				setExistingDeckNames(
