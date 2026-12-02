@@ -117,11 +117,23 @@
 		"path": "res://resources/cards/undead/altar-of-the-damned.tres",
 		"keywords": []
 	},
+	"Autel des Dons Perdus": {
+		"path": "res://resources/cards/artifact/autel-des-dons-perdus.tres",
+		"keywords": []
+	},
+	"Autel des Échos Muets": {
+		"path": "res://resources/cards/artifact/autel-des-echos-muets.tres",
+		"keywords": []
+	},
 	"Autel des Sacrifices": {
 		"path": "res://resources/cards/demon/altar-of-sacrifice.tres",
 		"keywords": [
 			"Pacte"
 		]
+	},
+	"Autel du Premier Dépôt": {
+		"path": "res://resources/cards/artifact/forge-eteinte.tres",
+		"keywords": []
 	},
 	"Bannière du Roi": {
 		"path": "res://resources/cards/human/kings-banner.tres",
@@ -137,6 +149,10 @@
 	},
 	"Bénédiction de Guerre": {
 		"path": "res://resources/cards/human/war-blessing.tres",
+		"keywords": []
+	},
+	"Bénédiction des Fondations": {
+		"path": "res://resources/cards/artifact/benediction-de-pierre.tres",
 		"keywords": []
 	},
 	"Berserker du Pacte": {
@@ -252,8 +268,24 @@
 		"path": "res://resources/cards/abomination/circle-of-assembly.tres",
 		"keywords": []
 	},
+	"Cercle de la Pierre Qui Chante": {
+		"path": "res://resources/cards/artifact/cercle-de-la-pierre-qui-chante.tres",
+		"keywords": []
+	},
 	"Cercle de Sacrifice": {
 		"path": "res://resources/cards/undead/circle-of-sacrifice.tres",
+		"keywords": []
+	},
+	"Cercle des Cendres Tièdes": {
+		"path": "res://resources/cards/artifact/cercle-des-cendres-tiedes.tres",
+		"keywords": []
+	},
+	"Cercle des Quatre Sceaux": {
+		"path": "res://resources/cards/artifact/rituel-du-second-geste.tres",
+		"keywords": []
+	},
+	"Cercle des Strates Anciennes": {
+		"path": "res://resources/cards/artifact/cercle-des-strates-anciennes.tres",
 		"keywords": []
 	},
 	"Cercle du Grand Pacte": {
@@ -262,16 +294,36 @@
 			"Pacte"
 		]
 	},
+	"Cercle du Jugement Muet": {
+		"path": "res://resources/cards/artifact/cercle-du-jugement-muet.tres",
+		"keywords": []
+	},
+	"Cercle du Jugement Sans Fin": {
+		"path": "res://resources/cards/artifact/cercle-du-jugement-sans-fin.tres",
+		"keywords": []
+	},
 	"Chair": {
 		"path": "res://resources/cards/undead/soul-shard.tres",
+		"keywords": []
+	},
+	"Chambre Funéraire": {
+		"path": "res://resources/cards/artifact/chambre-funeraire.tres",
 		"keywords": []
 	},
 	"Champion du Peuple Eorthalien": {
 		"path": "res://resources/cards/human/champion-of-the-people.tres",
 		"keywords": []
 	},
+	"Chape de Poussière": {
+		"path": "res://resources/cards/artifact/chape-de-poussiere.tres",
+		"keywords": []
+	},
 	"Charognard Putride": {
 		"path": "res://resources/cards/undead/putrid-scavenger.tres",
+		"keywords": []
+	},
+	"Chasseur de Reliques": {
+		"path": "res://resources/cards/artifact/chasseur-de-reliques.tres",
 		"keywords": []
 	},
 	"Chasseur des Abysses": {
@@ -330,6 +382,10 @@
 		"keywords": [
 			"Assimilation"
 		]
+	},
+	"Colonne des Pactes Rompus": {
+		"path": "res://resources/cards/artifact/colonne-des-pactes-rompus.tres",
+		"keywords": []
 	},
 	"Colosse Décomposé": {
 		"path": "res://resources/cards/undead/decayed-colossus.tres",
@@ -434,8 +490,16 @@
 		"path": "res://resources/cards/undead/gift-of-flesh.tres",
 		"keywords": []
 	},
+	"Écho de Pacotille": {
+		"path": "res://resources/cards/artifact/echo-de-pacotille.tres",
+		"keywords": []
+	},
 	"Écho des Chutes": {
 		"path": "res://resources/cards/abomination/echo-of-the-fallen.tres",
+		"keywords": []
+	},
+	"Écho du Premier Geste": {
+		"path": "res://resources/cards/artifact/echo-du-premier-geste.tres",
 		"keywords": []
 	},
 	"Éclaireur Ostranien Infiltré": {
@@ -448,6 +512,10 @@
 			"Assaut"
 		]
 	},
+	"Éclat de Grès Vivant": {
+		"path": "res://resources/cards/artifact/eclat-de-gres-vivant.tres",
+		"keywords": []
+	},
 	"Éclat de Putréfaction": {
 		"path": "res://resources/cards/undead/shard-of-putrefaction.tres",
 		"keywords": []
@@ -458,6 +526,10 @@
 	},
 	"Effigie Née d'Elle-Même": {
 		"path": "res://resources/cards/abomination/self-born-effigy.tres",
+		"keywords": []
+	},
+	"Effondrement du Sanctuaire": {
+		"path": "res://resources/cards/artifact/effondrement-du-sanctuaire.tres",
 		"keywords": []
 	},
 	"Émissaire de la Peste": {
@@ -508,6 +580,10 @@
 		"path": "res://resources/cards/undead/icy-embrace.tres",
 		"keywords": []
 	},
+	"Étreinte Pétrifiante": {
+		"path": "res://resources/cards/artifact/etreinte-petrifiante.tres",
+		"keywords": []
+	},
 	"Excroissance": {
 		"path": "res://resources/cards/abomination/overgrowth.tres",
 		"keywords": [
@@ -548,12 +624,24 @@
 			"Pacte"
 		]
 	},
+	"Faux-Semblant": {
+		"path": "res://resources/cards/artifact/faux-semblant.tres",
+		"keywords": []
+	},
+	"Fissure Runique": {
+		"path": "res://resources/cards/artifact/fissure-runique.tres",
+		"keywords": []
+	},
 	"Flamme Infernale": {
 		"path": "res://resources/cards/demon/infernal-flame.tres",
 		"keywords": []
 	},
 	"Fléau Écarlate": {
 		"path": "res://resources/cards/demon/crimson-scourge.tres",
+		"keywords": []
+	},
+	"Flétrissure Ancestrale": {
+		"path": "res://resources/cards/artifact/fletrissure-ancestrale.tres",
 		"keywords": []
 	},
 	"Formation Défensive": {
@@ -606,6 +694,14 @@
 			"Pacte"
 		]
 	},
+	"Gardien de l'Assaut Ancien": {
+		"path": "res://resources/cards/artifact/gardien-de-l-assaut-ancien.tres",
+		"keywords": []
+	},
+	"Gardien de l'Égide Ancienne": {
+		"path": "res://resources/cards/artifact/gardien-de-l-egide-ancienne.tres",
+		"keywords": []
+	},
 	"Gargouille de Cendres": {
 		"path": "res://resources/cards/demon/ashen-gargoyle.tres",
 		"keywords": [
@@ -622,6 +718,10 @@
 		"keywords": [
 			"Commandement"
 		]
+	},
+	"Golem de Basalte": {
+		"path": "res://resources/cards/artifact/golem-de-basalte.tres",
+		"keywords": []
 	},
 	"Gosier Béant": {
 		"path": "res://resources/cards/abomination/bottomless-hunger.tres",
@@ -735,12 +835,24 @@
 		"path": "res://resources/cards/human/divine-judgment.tres",
 		"keywords": []
 	},
+	"Jugement du Sceau Brisé": {
+		"path": "res://resources/cards/artifact/jugement-du-sceau-brise.tres",
+		"keywords": []
+	},
+	"L'Écho Sans Origine": {
+		"path": "res://resources/cards/artifact/l-echo-sans-origine.tres",
+		"keywords": []
+	},
 	"L'Éternel Gardien d'Aldrenia": {
 		"path": "res://resources/cards/human/eternal-guardian.tres",
 		"keywords": [
 			"Égide",
 			"Discipline"
 		]
+	},
+	"L'Éveilleur de Strates": {
+		"path": "res://resources/cards/artifact/l-eveilleur-de-strates.tres",
+		"keywords": []
 	},
 	"L'Innommable": {
 		"path": "res://resources/cards/abomination/the-nameless.tres",
@@ -803,6 +915,10 @@
 			"Formation"
 		]
 	},
+	"Larme de Jade Ancienne": {
+		"path": "res://resources/cards/artifact/larme-de-jade-ancienne.tres",
+		"keywords": []
+	},
 	"Larve Ascendante": {
 		"path": "res://resources/cards/demon/ascending-hellspawn.tres",
 		"keywords": [
@@ -819,6 +935,16 @@
 		"path": "res://resources/cards/demon/hellspawn-larva.tres",
 		"keywords": [
 			"Pacte"
+		]
+	},
+	"Le Cercle Qui Ne S'éteint Jamais": {
+		"path": "res://resources/cards/artifact/le-cercle-qui-ne-s-eteint-jamais.tres",
+		"keywords": []
+	},
+	"Le Colosse des Quatre Strates": {
+		"path": "res://resources/cards/artifact/le-dernier-rempart-fossilise.tres",
+		"keywords": [
+			"Rempart"
 		]
 	},
 	"Le Corrupteur": {
@@ -853,6 +979,10 @@
 		"path": "res://resources/cards/abomination/reshaped-return.tres",
 		"keywords": []
 	},
+	"Le Héraut Du Second Pas": {
+		"path": "res://resources/cards/artifact/le-heraut-du-second-pas.tres",
+		"keywords": []
+	},
 	"Le Marchand d'Âmes": {
 		"path": "res://resources/cards/demon/soul-merchant.tres",
 		"keywords": [
@@ -863,12 +993,20 @@
 		"path": "res://resources/cards/undead/the-plague-doctor.tres",
 		"keywords": []
 	},
+	"Le Muet Qui Regarde": {
+		"path": "res://resources/cards/artifact/le-muet-qui-regarde.tres",
+		"keywords": []
+	},
 	"Le Patient Zéro": {
 		"path": "res://resources/cards/undead/patient-zero.tres",
 		"keywords": []
 	},
 	"Le Premier Écart": {
 		"path": "res://resources/cards/abomination/first-deviation.tres",
+		"keywords": []
+	},
+	"Le Reliquaire Adaptatif": {
+		"path": "res://resources/cards/artifact/relique-de-la-frenesie.tres",
 		"keywords": []
 	},
 	"Le Rempart Vivant de Skeldara": {
@@ -885,12 +1023,28 @@
 			"Commandement"
 		]
 	},
+	"Le Sans-Visage": {
+		"path": "res://resources/cards/artifact/le-sans-visage.tres",
+		"keywords": []
+	},
 	"Le Sculpteur Sans Mains": {
 		"path": "res://resources/cards/abomination/handless-sculptor.tres",
 		"keywords": []
 	},
+	"Le Second Souffle": {
+		"path": "res://resources/cards/artifact/le-second-souffle.tres",
+		"keywords": []
+	},
 	"Le Trieur de Chairs": {
 		"path": "res://resources/cards/abomination/flesh-sorter.tres",
+		"keywords": []
+	},
+	"Le Veilleur Qui Répète": {
+		"path": "res://resources/cards/artifact/le-veilleur-qui-repete.tres",
+		"keywords": []
+	},
+	"Le Vestige des Quatre Mondes": {
+		"path": "res://resources/cards/artifact/vestige-de-l-ancien-monde.tres",
 		"keywords": []
 	},
 	"Lente Altération": {
@@ -930,6 +1084,10 @@
 		"keywords": [
 			"Commandement"
 		]
+	},
+	"Marée de Poussière": {
+		"path": "res://resources/cards/artifact/maree-de-poussiere.tres",
+		"keywords": []
 	},
 	"Marque du Pacte": {
 		"path": "res://resources/cards/demon/mark-of-the-pact.tres",
@@ -986,6 +1144,10 @@
 		"path": "res://resources/cards/human/impassable-wall.tres",
 		"keywords": []
 	},
+	"Murmure Étouffé": {
+		"path": "res://resources/cards/artifact/murmure-etouffe.tres",
+		"keywords": []
+	},
 	"Murmure Funeste": {
 		"path": "res://resources/cards/undead/doomed-whisper.tres",
 		"keywords": []
@@ -1022,6 +1184,18 @@
 			"Infiltration",
 			"Fusion"
 		]
+	},
+	"Onde de Jouvence": {
+		"path": "res://resources/cards/artifact/onde-de-jouvence.tres",
+		"keywords": []
+	},
+	"Onde de la Source Tarie": {
+		"path": "res://resources/cards/artifact/onde-de-la-source-tarie.tres",
+		"keywords": []
+	},
+	"Onde du Cataclysme": {
+		"path": "res://resources/cards/artifact/onde-du-cataclysme.tres",
+		"keywords": []
 	},
 	"Ordre d'Avancer": {
 		"path": "res://resources/cards/human/advance-order.tres",
@@ -1077,8 +1251,20 @@
 		"path": "res://resources/cards/abomination/mutating-rain.tres",
 		"keywords": []
 	},
+	"Poids de la Pierre Ancienne": {
+		"path": "res://resources/cards/artifact/poids-de-la-pierre-ancienne.tres",
+		"keywords": []
+	},
+	"Poigne des Strates": {
+		"path": "res://resources/cards/artifact/poigne-glaciale.tres",
+		"keywords": []
+	},
 	"Poigne du Cimetière": {
 		"path": "res://resources/cards/undead/grip-of-the-graveyard.tres",
+		"keywords": []
+	},
+	"Porte-Chance Fossilisé": {
+		"path": "res://resources/cards/artifact/porte-chance-fossilise.tres",
 		"keywords": []
 	},
 	"Porte-Étendard Aldrénien": {
@@ -1087,6 +1273,18 @@
 	},
 	"Porteur de Bouclier Eorthalien": {
 		"path": "res://resources/cards/human/shield-bearer.tres",
+		"keywords": []
+	},
+	"Porteur de Rempart Oublié": {
+		"path": "res://resources/cards/artifact/porteur-de-rempart-oublie.tres",
+		"keywords": []
+	},
+	"Porteur de Silex": {
+		"path": "res://resources/cards/artifact/porteur-de-silex.tres",
+		"keywords": []
+	},
+	"Porteuse de Cendres": {
+		"path": "res://resources/cards/artifact/porteuse-de-cendres.tres",
 		"keywords": []
 	},
 	"Possédé Écarlate": {
@@ -1102,6 +1300,10 @@
 			"Assaut",
 			"Venin mortel"
 		]
+	},
+	"Poussière du Temps": {
+		"path": "res://resources/cards/artifact/poussiere-du-temps.tres",
+		"keywords": []
 	},
 	"Poussière Mordante": {
 		"path": "res://resources/cards/abomination/shifting-dust.tres",
@@ -1136,6 +1338,10 @@
 		"path": "res://resources/cards/undead/decaying-crawler.tres",
 		"keywords": []
 	},
+	"Rappel du Grand Rite": {
+		"path": "res://resources/cards/artifact/rappel-du-grand-rite.tres",
+		"keywords": []
+	},
 	"Ravageur des Flammes": {
 		"path": "res://resources/cards/demon/inferno-ravager.tres",
 		"keywords": [
@@ -1148,6 +1354,10 @@
 		"keywords": [
 			"Ravage"
 		]
+	},
+	"Reflet Trouble": {
+		"path": "res://resources/cards/artifact/reflet-trouble.tres",
+		"keywords": []
 	},
 	"Regard Détaché": {
 		"path": "res://resources/cards/abomination/detached-gaze.tres",
@@ -1167,6 +1377,10 @@
 	},
 	"Rite de Sang": {
 		"path": "res://resources/cards/demon/blood-rite.tres",
+		"keywords": []
+	},
+	"Rite des Veines Mêlées": {
+		"path": "res://resources/cards/artifact/rite-du-venin-oublie.tres",
 		"keywords": []
 	},
 	"Rituel d'Exhumation": {
@@ -1189,6 +1403,10 @@
 		"path": "res://resources/cards/abomination/ritual-of-mending-flesh.tres",
 		"keywords": []
 	},
+	"Rituel de la Chambre Scellée": {
+		"path": "res://resources/cards/artifact/rituel-de-la-chambre-scellee.tres",
+		"keywords": []
+	},
 	"Rituel de la Digestion": {
 		"path": "res://resources/cards/abomination/all-devouring-belly.tres",
 		"keywords": []
@@ -1197,12 +1415,20 @@
 		"path": "res://resources/cards/undead/ritual-of-the-bottomless-pit.tres",
 		"keywords": []
 	},
+	"Rituel de la Fracture Lente": {
+		"path": "res://resources/cards/artifact/rituel-de-la-fracture-lente.tres",
+		"keywords": []
+	},
 	"Rituel de la Terreur": {
 		"path": "res://resources/cards/demon/chainmaster.tres",
 		"keywords": []
 	},
 	"Rituel de Résurrection": {
 		"path": "res://resources/cards/undead/resurrection-ritual.tres",
+		"keywords": []
+	},
+	"Rituel des Strates Sans Fin": {
+		"path": "res://resources/cards/artifact/rituel-des-strates-sans-fin.tres",
 		"keywords": []
 	},
 	"Rituel du Fil Tendu": {
@@ -1225,6 +1451,10 @@
 	},
 	"Rituel du Remodelage": {
 		"path": "res://resources/cards/abomination/ritual-of-shifting-form.tres",
+		"keywords": []
+	},
+	"Rituel du Socle": {
+		"path": "res://resources/cards/artifact/rituel-du-sceau-rouille.tres",
 		"keywords": []
 	},
 	"Roi Démon Écarlate": {
@@ -1260,12 +1490,28 @@
 		"path": "res://resources/cards/human/royal-seal.tres",
 		"keywords": []
 	},
+	"Sceau de l'Infiltration": {
+		"path": "res://resources/cards/artifact/sceau-de-l-infiltration.tres",
+		"keywords": []
+	},
+	"Sceau de la Rancœur Ancienne": {
+		"path": "res://resources/cards/artifact/sceau-de-la-rancoeur-ancienne.tres",
+		"keywords": []
+	},
 	"Sceau de Préservation": {
 		"path": "res://resources/cards/demon/keeper-of-the-black-throne.tres",
 		"keywords": []
 	},
 	"Sceau du Répit": {
 		"path": "res://resources/cards/demon/seal-of-respite.tres",
+		"keywords": []
+	},
+	"Sceau du Silence Oublié": {
+		"path": "res://resources/cards/artifact/sceau-du-silence-oublie.tres",
+		"keywords": []
+	},
+	"Sceau Muet Définitif": {
+		"path": "res://resources/cards/artifact/sceau-muet-definitif.tres",
 		"keywords": []
 	},
 	"Second Regard": {
@@ -1288,6 +1534,12 @@
 		"path": "res://resources/cards/abomination/knot-sower.tres",
 		"keywords": [
 			"Fusion"
+		]
+	},
+	"Sentinelle de Basalte": {
+		"path": "res://resources/cards/artifact/sentinelle-de-basalte.tres",
+		"keywords": [
+			"Rempart"
 		]
 	},
 	"Sentinelle des Remparts d'Aldrenia": {
@@ -1315,6 +1567,10 @@
 		"path": "res://resources/cards/undead/gaunt-servant.tres",
 		"keywords": []
 	},
+	"Siphon de Basalte": {
+		"path": "res://resources/cards/artifact/siphon-de-basalte.tres",
+		"keywords": []
+	},
 	"Soldat Dreamarien de la Foi": {
 		"path": "res://resources/cards/human/faith-soldier.tres",
 		"keywords": [
@@ -1335,6 +1591,10 @@
 		"path": "res://resources/cards/demon/grand-corrupter.tres",
 		"keywords": []
 	},
+	"Souffle du Cairn": {
+		"path": "res://resources/cards/artifact/souffle-du-cairn.tres",
+		"keywords": []
+	},
 	"Souffle du Charnier": {
 		"path": "res://resources/cards/undead/breath-of-the-charnel-house.tres",
 		"keywords": []
@@ -1343,8 +1603,20 @@
 		"path": "res://resources/cards/undead/necrotic-breath.tres",
 		"keywords": []
 	},
+	"Stèle de la Première Pierre": {
+		"path": "res://resources/cards/artifact/stele-de-la-premiere-pierre.tres",
+		"keywords": []
+	},
+	"Strate Instable": {
+		"path": "res://resources/cards/artifact/voile-de-poussiere.tres",
+		"keywords": []
+	},
 	"Stratège Royal d'Aldrenia": {
 		"path": "res://resources/cards/human/royal-strategist.tres",
+		"keywords": []
+	},
+	"Suaire de Givre": {
+		"path": "res://resources/cards/artifact/suaire-de-givre.tres",
 		"keywords": []
 	},
 	"Suceur d'Âmes": {
@@ -1406,6 +1678,14 @@
 		"path": "res://resources/cards/demon/ultimate-sacrifice.tres",
 		"keywords": []
 	},
+	"Urne Scellée": {
+		"path": "res://resources/cards/artifact/urne-scellee.tres",
+		"keywords": []
+	},
+	"Usurpateur": {
+		"path": "res://resources/cards/artifact/usurpateur.tres",
+		"keywords": []
+	},
 	"Vague de Corruption": {
 		"path": "res://resources/cards/demon/wave-of-corruption.tres",
 		"keywords": []
@@ -1425,6 +1705,14 @@
 			"Venin mortel"
 		]
 	},
+	"Veine de Mana Fossile": {
+		"path": "res://resources/cards/artifact/veine-de-mana-fossile.tres",
+		"keywords": []
+	},
+	"Verdict des Strates": {
+		"path": "res://resources/cards/artifact/verdict-de-poussiere.tres",
+		"keywords": []
+	},
 	"Vétéran Skeldarien des Marches": {
 		"path": "res://resources/cards/human/march-veteran.tres",
 		"keywords": []
@@ -1441,6 +1729,10 @@
 	},
 	"Volée de Flèches": {
 		"path": "res://resources/cards/human/arrow-volley.tres",
+		"keywords": []
+	},
+	"Voleur de Dépôts": {
+		"path": "res://resources/cards/artifact/voleur-de-visage.tres",
 		"keywords": []
 	},
 	"Vortex des Âmes": {
