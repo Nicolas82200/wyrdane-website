@@ -133,7 +133,7 @@ export const HOME_CONTENT: Record<Language, HomeContent> = {
 			{ id: "t_resonance", name: "Resonance", text: "Triggers when an allied minion attacks." },
 			{ id: "t_grief", name: "Mourning", text: "Triggers when an allied minion dies." },
 			{ id: "t_sacrifice", name: "Sacrifice", text: "Sacrifice one or more minions as an additional cost." },
-			{ id: "t_execution", name: "Execution", text: "Triggers when this minion kills an enemy by attacking." },
+			{ id: "t_execution", name: "Execution", text: "Triggers when this minion kills an enemy minion in combat, whether attacking or defending." },
 			{ id: "t_carnage", name: "Carnage", text: "Triggers when an enemy minion dies." },
 			{
 				id: "t_death_rage",
@@ -254,7 +254,7 @@ export const HOME_CONTENT: Record<Language, HomeContent> = {
 			{ id: "t_resonance", name: "Résonance", text: "Déclenché quand un serviteur allié attaque." },
 			{ id: "t_grief", name: "Deuil", text: "Déclenché quand un serviteur allié meurt." },
 			{ id: "t_sacrifice", name: "Sacrifice", text: "Sacrifie un ou plusieurs serviteurs en coût supplémentaire." },
-			{ id: "t_execution", name: "Exécution", text: "Déclenché quand ce serviteur tue un ennemi en attaquant." },
+			{ id: "t_execution", name: "Exécution", text: "Déclenché quand ce serviteur tue un serviteur ennemi au combat, qu'il attaque ou qu'il se défende." },
 			{ id: "t_carnage", name: "Carnage", text: "Déclenché quand un serviteur ennemi meurt." },
 			{
 				id: "t_death_rage",

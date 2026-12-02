@@ -450,42 +450,6 @@
 		]
 	},
 	{
-		"name": "Autel des Dons Perdus",
-		"race": "",
-		"card_type": "Enchantement",
-		"rarity": "Épique",
-		"cost": 5,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Renfort (une fois par tour) : Le serviteur invoqué gagne REMPART de façon permanente.",
-		"flavor": "Il ne donne plus grand-chose. Mais ce qu'il donne encore, il le donne pour de bon.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/altar-of-lost-gifts.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnSummon"
-		]
-	},
-	{
-		"name": "Autel des Échos Muets",
-		"race": "",
-		"card_type": "Enchantement",
-		"rarity": "Épique",
-		"cost": 5,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Deuil : Un serviteur ciblé que vous contrôlez restaure 2 points de vie.",
-		"flavor": "L'autel ne parle jamais des morts. Il se contente de rendre un peu de souffle aux vivants.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/altar-of-silent-echoes.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnGrief"
-		]
-	},
-	{
 		"name": "Autel des Sacrifices",
 		"race": "Demon",
 		"card_type": "Enchantement",
@@ -503,24 +467,6 @@
 		],
 		"triggers": [
 			"OnGrief"
-		]
-	},
-	{
-		"name": "Autel du Premier Dépôt",
-		"race": "",
-		"card_type": "Enchantement",
-		"rarity": "Épique",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Fondation : Piochez 1 carte.",
-		"flavor": "On y a posé quelque chose, très tôt. L'autel attend qu'on recommence.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/extinguished-forge.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnResourcePlayed"
 		]
 	},
 	{
@@ -590,22 +536,6 @@
 		"flavor": "Ce n'est pas de la magie. C'est la conviction qu'un prêtre de Dreamar a mise dans ses mains.",
 		"charges": null,
 		"image_path": "/assets/card_art/human/war-blessing.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "Bénédiction des Fondations",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Commune",
-		"cost": 2,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Un serviteur ciblé que vous contrôlez gagne +1/+1 par ressource différente que vous contrôlez, de façon permanente.",
-		"flavor": "La pierre ne bénit personne. Elle rend ce qu'on a posé sous elle, exactement.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/stones-blessing.jpg",
 		"keywords": [],
 		"triggers": []
 	},
@@ -1021,24 +951,6 @@
 		]
 	},
 	{
-		"name": "Cercle de la Pierre Qui Chante",
-		"race": "",
-		"card_type": "Rituel",
-		"rarity": "Commune",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Éveil : Un serviteur ciblé que vous contrôlez gagne +0/+1 de façon permanente.",
-		"flavor": "La pierre ne chante pas fort. Mais chaque note qu'elle laisse échapper laisse une trace durable.",
-		"charges": 3,
-		"image_path": "/assets/card_art/artefact/circle-of-the-singing-stone.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnAwaken"
-		]
-	},
-	{
 		"name": "Cercle de Sacrifice",
 		"race": "Mort-Vivant",
 		"card_type": "Rituel",
@@ -1054,60 +966,6 @@
 		"keywords": [],
 		"triggers": [
 			"OnSacrifice"
-		]
-	},
-	{
-		"name": "Cercle des Cendres Tièdes",
-		"race": "",
-		"card_type": "Rituel",
-		"rarity": "Épique",
-		"cost": 5,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Éveil : Restaure 2 points de vie à un serviteur ciblé que vous contrôlez.",
-		"flavor": "Les cendres n'ont jamais complètement refroidi. Elles gardent, tièdes, de quoi soigner encore un peu.",
-		"charges": 3,
-		"image_path": "/assets/card_art/artefact/circle-of-warm-ashes.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnAwaken"
-		]
-	},
-	{
-		"name": "Cercle des Quatre Sceaux",
-		"race": "",
-		"card_type": "Rituel",
-		"rarity": "Rare",
-		"cost": 4,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Éveil : Piochez 1 carte.\\nSi vous contrôlez 3 ressources différentes, piochez 2 cartes à la place.",
-		"flavor": "Quatre sceaux, quatre serrures. Le cercle s'ouvre d'autant plus large qu'on lui apporte de clés.",
-		"charges": 3,
-		"image_path": "/assets/card_art/artefact/rite-of-the-second-gesture.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnAwaken"
-		]
-	},
-	{
-		"name": "Cercle des Strates Anciennes",
-		"race": "",
-		"card_type": "Rituel",
-		"rarity": "Rare",
-		"cost": 4,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Éveil : Le serviteur que vous contrôlez avec le moins de points de vie restaure 2 points de vie.",
-		"flavor": "Chaque strate garde la mémoire d'une guérison passée. Le cercle ne fait que la répéter.",
-		"charges": 3,
-		"image_path": "/assets/card_art/artefact/circle-of-ancient-strata.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnAwaken"
 		]
 	},
 	{
@@ -1131,42 +989,6 @@
 		]
 	},
 	{
-		"name": "Cercle du Jugement Muet",
-		"race": "",
-		"card_type": "Rituel",
-		"rarity": "Légendaire",
-		"cost": 6,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Éveil : Détruit un serviteur aléatoire que votre adversaire contrôle ayant 2 points de vie ou moins.",
-		"flavor": "Il ne prononce jamais son verdict à voix haute. Il n'en a pas besoin.",
-		"charges": 2,
-		"image_path": "/assets/card_art/artefact/circle-of-silent-judgment.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnAwaken"
-		]
-	},
-	{
-		"name": "Cercle du Jugement Sans Fin",
-		"race": "",
-		"card_type": "Rituel",
-		"rarity": "Légendaire",
-		"cost": 8,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Éveil : Détruit un serviteur ciblé que votre adversaire contrôle ayant 2 points de vie ou moins.",
-		"flavor": "Le cercle ne juge jamais qu'une fois. Il recommence, encore et encore, tant qu'il en a la force.",
-		"charges": 2,
-		"image_path": "/assets/card_art/artefact/circle-of-endless-judgment.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnAwaken"
-		]
-	},
-	{
 		"name": "Chair",
 		"race": "Mort-Vivant",
 		"card_type": "Ressource",
@@ -1181,24 +1003,6 @@
 		"image_path": "/assets/card_art/resource/undead-resource.jpg",
 		"keywords": [],
 		"triggers": []
-	},
-	{
-		"name": "Chambre Funéraire",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Rare",
-		"cost": 4,
-		"lane": "Avant",
-		"attack": 3,
-		"hp": 5,
-		"effect": "Dernier Souffle : Ajoute un Fragment Curatif à votre main.",
-		"flavor": "Elle ne garde pas les morts. Elle garde de quoi soigner les vivants.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/funerary-chamber.jpg",
-		"keywords": [],
-		"triggers": [
-			"DEATHRATTLE"
-		]
 	},
 	{
 		"name": "Champion du Peuple Eorthalien",
@@ -1219,22 +1023,6 @@
 		]
 	},
 	{
-		"name": "Chape de Poussière",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Tous les serviteurs que votre adversaire contrôle perdent -1/-1 jusqu'à la fin du tour.",
-		"flavor": "Une chape ancienne s'abat, et pour un instant, plus rien ne respire tout à fait comme avant.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/dust-shroud.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Charognard Putride",
 		"race": "Mort-Vivant",
 		"card_type": "Serviteur",
@@ -1250,24 +1038,6 @@
 		"keywords": [],
 		"triggers": [
 			"DEATHRATTLE"
-		]
-	},
-	{
-		"name": "Chasseur de Reliques",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": "Hybride",
-		"attack": 4,
-		"hp": 2,
-		"effect": "Fondation : Ce serviteur gagne +1/+1 de façon permanente.",
-		"flavor": "Il n'a jamais rien trouvé de vivant. Mais chaque strate qu'on ouvre devant lui le rend un peu plus lourd.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/relic-hunter.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnResourcePlayed"
 		]
 	},
 	{
@@ -1474,24 +1244,6 @@
 			"Assimilation"
 		],
 		"triggers": []
-	},
-	{
-		"name": "Colonne des Pactes Rompus",
-		"race": "",
-		"card_type": "Enchantement",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Renfort : Le serviteur invoqué gagne RAVAGE jusqu'à la fin du tour.",
-		"flavor": "Chaque pacte gravé dessus a été rompu. La colonne, elle, s'en souvient encore.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/pillar-of-broken-pacts.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnSummon"
-		]
 	},
 	{
 		"name": "Colosse Décomposé",
@@ -1893,24 +1645,6 @@
 		"triggers": []
 	},
 	{
-		"name": "Écho de Pacotille",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Commune",
-		"cost": 1,
-		"lane": "Hybride",
-		"attack": 1,
-		"hp": 1,
-		"effect": "Arrivée : Devient une copie exacte d'un serviteur ciblé que vous contrôlez, de coût 1 ou moins.",
-		"flavor": "Il ne sait pas qui il est. Il ne sait qu'imiter, et encore, mal.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/trinket-echo.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
 		"name": "Écho des Chutes",
 		"race": "Abomination",
 		"card_type": "Rituel",
@@ -1927,22 +1661,6 @@
 		"triggers": [
 			"OnDevoration"
 		]
-	},
-	{
-		"name": "Écho du Premier Geste",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Réactive tous les déclencheurs d'un serviteur ciblé que vous contrôlez, de coût 2 ou moins.",
-		"flavor": "Le premier geste ne compte jamais vraiment. Celui-ci compte deux fois.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/echo-of-the-first-gesture.jpg",
-		"keywords": [],
-		"triggers": []
 	},
 	{
 		"name": "Éclaireur Ostranien Infiltré",
@@ -1981,22 +1699,6 @@
 		"triggers": [
 			"ONPLAY"
 		]
-	},
-	{
-		"name": "Éclat de Grès Vivant",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Commune",
-		"cost": 1,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Un serviteur ciblé que vous contrôlez gagne +1/+1 de façon permanente.",
-		"flavor": "La pierre vivante ne pousse pas. Elle se souvient d'avoir été plus grande.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/shard-of-living-sandstone.jpg",
-		"keywords": [],
-		"triggers": []
 	},
 	{
 		"name": "Éclat de Putréfaction",
@@ -2049,22 +1751,6 @@
 		"triggers": [
 			"OnResonance"
 		]
-	},
-	{
-		"name": "Effondrement du Sanctuaire",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Épique",
-		"cost": 6,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Détruit un serviteur ciblé que votre adversaire contrôle.",
-		"flavor": "Ce que le sanctuaire protégeait n'a pas survécu à sa chute.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/sanctuary-collapse.jpg",
-		"keywords": [],
-		"triggers": []
 	},
 	{
 		"name": "Émissaire de la Peste",
@@ -2244,22 +1930,6 @@
 		"triggers": []
 	},
 	{
-		"name": "Étreinte Pétrifiante",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Commune",
-		"cost": 2,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Gèle un serviteur ciblé que votre adversaire contrôle un tour.",
-		"flavor": "L'étreinte n'a rien de tendre. Mais elle a le mérite d'être immobile.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/petrifying-embrace.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Excroissance",
 		"race": "Abomination",
 		"card_type": "Serviteur",
@@ -2392,40 +2062,6 @@
 		]
 	},
 	{
-		"name": "Faux-Semblant",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Commune",
-		"cost": 1,
-		"lane": "Hybride",
-		"attack": 2,
-		"hp": 1,
-		"effect": "Arrivée : Devient une copie exacte d'un serviteur ciblé que vous contrôlez, de coût 3 ou moins.",
-		"flavor": "Il porte le visage de quelqu'un d'autre. Il porte aussi, un temps, sa force.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/false-reflection.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
-		"name": "Fissure Runique",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Commune",
-		"cost": 2,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Un serviteur ciblé que votre adversaire contrôle perd -2/-0 jusqu'à la fin du tour.",
-		"flavor": "La rune se fissure, et avec elle, la force qu'elle retenait.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/runic-fissure.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Flamme Infernale",
 		"race": "Demon",
 		"card_type": "Incantation",
@@ -2458,22 +2094,6 @@
 		"triggers": [
 			"OnCarnage"
 		]
-	},
-	{
-		"name": "Flétrissure Ancestrale",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Un serviteur ciblé que votre adversaire contrôle perd -3/-3 de façon permanente.",
-		"flavor": "Rien ne résiste à une flétrissure assez vieille pour avoir déjà tout vu se faner.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/ancestral-withering.jpg",
-		"keywords": [],
-		"triggers": []
 	},
 	{
 		"name": "Formation Défensive",
@@ -2672,42 +2292,6 @@
 		]
 	},
 	{
-		"name": "Gardien de l'Assaut Ancien",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": "Avant",
-		"attack": 3,
-		"hp": 2,
-		"effect": "Arrivée : Le serviteur adjacent que vous contrôlez gagne ASSAUT de façon permanente.",
-		"flavor": "Il ne se souvient plus pourquoi il chargeait. Seulement qu'il fallait le faire.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/warden-of-the-ancient-assault.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
-		"name": "Gardien de l'Égide Ancienne",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Rare",
-		"cost": 4,
-		"lane": "Arrière",
-		"attack": 2,
-		"hp": 5,
-		"effect": "Arrivée : Un serviteur ciblé que vous contrôlez gagne ÉGIDE jusqu'à la fin du prochain tour de votre adversaire.",
-		"flavor": "L'égide qu'il porte n'a jamais failli. Elle a juste fini par le trouver, lui, en dernier.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/warden-of-the-ancient-aegis.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
 		"name": "Gargouille de Cendres",
 		"race": "Demon",
 		"card_type": "Serviteur",
@@ -2762,24 +2346,6 @@
 		],
 		"triggers": [
 			"OnAwaken"
-		]
-	},
-	{
-		"name": "Golem de Basalte",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Commune",
-		"cost": 3,
-		"lane": "Avant",
-		"attack": 3,
-		"hp": 4,
-		"effect": "Dernier Souffle : Ajoute une Pierre Volcanique à votre main.",
-		"flavor": "Il ne meurt pas. Il se refroidit, et laisse quelque chose derrière.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/basalt-golem.jpg",
-		"keywords": [],
-		"triggers": [
-			"DEATHRATTLE"
 		]
 	},
 	{
@@ -3203,38 +2769,6 @@
 		"triggers": []
 	},
 	{
-		"name": "Jugement du Sceau Brisé",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 4,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Détruit un serviteur ciblé que votre adversaire contrôle ayant 3 points de vie ou moins.",
-		"flavor": "Le sceau ne juge personne. Il se contente de rappeler ce qui était déjà brisé.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/judgment-of-the-broken-seal.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "L'Écho Sans Origine",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Légendaire",
-		"cost": 8,
-		"lane": "Avant",
-		"attack": 6,
-		"hp": 4,
-		"effect": "Tant que ce serviteur est en jeu, tous les déclencheurs des serviteurs que vous contrôlez se déclenchent une fois de plus.",
-		"flavor": "Il n'a jamais rien fait la première fois. Il se contente d'imiter, exactement.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/the-echo-without-origin.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "L'Éternel Gardien d'Aldrenia",
 		"race": "Humain",
 		"card_type": "Serviteur",
@@ -3251,24 +2785,6 @@
 			"Égide",
 			"Discipline"
 		],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
-		"name": "L'Éveilleur de Strates",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Épique",
-		"cost": 5,
-		"lane": "Hybride",
-		"attack": 3,
-		"hp": 5,
-		"effect": "Arrivée : Réactive tous les déclencheurs d'un serviteur ciblé que vous contrôlez, de coût 3 ou moins.",
-		"flavor": "Chaque strate qu'il touche se souvient soudain de tout ce qu'elle avait déjà fait.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/the-strata-awakener.jpg",
-		"keywords": [],
 		"triggers": [
 			"ONPLAY"
 		]
@@ -3497,22 +3013,6 @@
 		]
 	},
 	{
-		"name": "Larme de Jade Ancienne",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Commune",
-		"cost": 2,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Restaure 3 points de vie à un serviteur ciblé que vous contrôlez.",
-		"flavor": "Une larme pétrifiée depuis des siècles, qui n'a rien perdu de sa douceur.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/ancient-jade-tear.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Larve Ascendante",
 		"race": "Demon",
 		"card_type": "Serviteur",
@@ -3563,44 +3063,6 @@
 		"image_path": "/assets/card_art/demon/hellspawn-larva.jpg",
 		"keywords": [
 			"Pacte"
-		],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
-		"name": "Le Cercle Qui Ne S'éteint Jamais",
-		"race": "",
-		"card_type": "Enchantement",
-		"rarity": "Légendaire",
-		"cost": 7,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Renfort : Le serviteur invoqué gagne REMPART et ASSAUT de façon permanente.",
-		"flavor": "D'autres cercles se sont éteints avant lui. Celui-ci refuse, tout simplement, de s'arrêter.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/the-circle-that-never-dies.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnSummon"
-		]
-	},
-	{
-		"name": "Le Colosse des Quatre Strates",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Légendaire",
-		"cost": 7,
-		"lane": "Arrière",
-		"attack": 5,
-		"hp": 8,
-		"effect": "REMPART.\\nArrivée : Ce serviteur gagne ASSAUT, puis ÉGIDE à 2 ressources différentes et RAVAGE à 3.\\n4 ressources différentes : il gagne tous les mots-clés.",
-		"flavor": "Il fut le dernier à tenir la ligne. Chaque strate qu'on lui apporte lui rend un peu de ce qu'il savait faire.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/the-last-fossilized-bastion.jpg",
-		"keywords": [
-			"Rempart"
 		],
 		"triggers": [
 			"ONPLAY"
@@ -3717,22 +3179,6 @@
 		]
 	},
 	{
-		"name": "Le Héraut Du Second Pas",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Épique",
-		"cost": 4,
-		"lane": "Hybride",
-		"attack": 3,
-		"hp": 4,
-		"effect": "Tant que ce serviteur est en jeu, l'Arrivée des serviteurs que vous contrôlez se déclenche une fois de plus.",
-		"flavor": "Chaque entrée laisse une empreinte. La sienne en laisse deux.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/herald-of-the-second-step.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Le Marchand d'Âmes",
 		"race": "Demon",
 		"card_type": "Serviteur",
@@ -3771,22 +3217,6 @@
 		]
 	},
 	{
-		"name": "Le Muet Qui Regarde",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Épique",
-		"cost": 4,
-		"lane": "Arrière",
-		"attack": 3,
-		"hp": 5,
-		"effect": "Tant que ce serviteur est en jeu, la Blessure des serviteurs que vous contrôlez se déclenche une fois de plus.",
-		"flavor": "Il ne dit jamais rien quand un coup passe. Il se contente de le faire recompter.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/the-silent-watcher.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Le Patient Zéro",
 		"race": "Mort-Vivant",
 		"card_type": "Serviteur",
@@ -3817,24 +3247,6 @@
 		"flavor": "Tout a commencé par une simple erreur de forme. Rien ne s'est arrêté depuis.",
 		"charges": null,
 		"image_path": "/assets/card_art/abomination/first-deviation.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
-		"name": "Le Reliquaire Adaptatif",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Épique",
-		"cost": 5,
-		"lane": "Hybride",
-		"attack": 3,
-		"hp": 4,
-		"effect": "Arrivée : Inflige 3 points de dégâts à un serviteur ciblé ennemi.\\nÉvolutif.",
-		"flavor": "Il ne contient rien qui lui appartienne. Il rend simplement ce qu'on a laissé dedans.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/relic-of-frenzy.jpg",
 		"keywords": [],
 		"triggers": [
 			"ONPLAY"
@@ -3883,24 +3295,6 @@
 		]
 	},
 	{
-		"name": "Le Sans-Visage",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Légendaire",
-		"cost": 4,
-		"lane": "Hybride",
-		"attack": 8,
-		"hp": 4,
-		"effect": "Arrivée : Devient une copie exacte d'un serviteur ciblé, le vôtre ou celui de votre adversaire, quel que soit son coût, puis gagne +1/+1 de façon permanente.",
-		"flavor": "Il n'a pas de visage à lui. Il en a simplement volé un de plus.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/the-faceless-one.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
 		"name": "Le Sculpteur Sans Mains",
 		"race": "Abomination",
 		"card_type": "Serviteur",
@@ -3913,24 +3307,6 @@
 		"flavor": "\"La forme n'est qu'une suggestion. Je préfère négocier.\"",
 		"charges": null,
 		"image_path": "/assets/card_art/abomination/handless-sculptor.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
-		"name": "Le Second Souffle",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Épique",
-		"cost": 6,
-		"lane": "Avant",
-		"attack": 5,
-		"hp": 5,
-		"effect": "Arrivée : Devient une copie exacte d'un serviteur ciblé que votre adversaire contrôle, de coût 6 ou moins.",
-		"flavor": "Le premier souffle appartenait à quelqu'un d'autre. Celui-ci, il compte bien le garder.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/the-second-breath.jpg",
 		"keywords": [],
 		"triggers": [
 			"ONPLAY"
@@ -3952,40 +3328,6 @@
 		"keywords": [],
 		"triggers": [
 			"ONPLAY"
-		]
-	},
-	{
-		"name": "Le Veilleur Qui Répète",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Épique",
-		"cost": 5,
-		"lane": "Hybride",
-		"attack": 3,
-		"hp": 5,
-		"effect": "Tant que ce serviteur est en jeu, le Dernier Souffle des serviteurs que vous contrôlez se déclenche une fois de plus.",
-		"flavor": "Il ne pleure pas les morts. Il les fait recommencer.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/the-repeating-watcher.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "Le Vestige des Quatre Mondes",
-		"race": "",
-		"card_type": "Enchantement",
-		"rarity": "Légendaire",
-		"cost": 6,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Renfort : Le serviteur invoqué gagne +1/+1 par ressource différente que vous contrôlez, de façon permanente.",
-		"flavor": "Les quatre mondes dont il vient n'existent plus. Il distribue encore ce que chacun lui a laissé.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/vestige-of-the-ancient-world.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnSummon"
 		]
 	},
 	{
@@ -4137,22 +3479,6 @@
 		"triggers": [
 			"OnAwaken"
 		]
-	},
-	{
-		"name": "Marée de Poussière",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 2,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Renvoie un serviteur ciblé que votre adversaire contrôle dans la main de son propriétaire.",
-		"flavor": "Ce que la poussière recouvre n'est jamais vraiment parti.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/dust-tide.jpg",
-		"keywords": [],
-		"triggers": []
 	},
 	{
 		"name": "Marque du Pacte",
@@ -4366,22 +3692,6 @@
 		]
 	},
 	{
-		"name": "Murmure Étouffé",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Commune",
-		"cost": 2,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Réduit au silence un serviteur ciblé que votre adversaire contrôle, jusqu'au début de votre prochain tour.",
-		"flavor": "Certains murmures ne portent pas loin. Celui-là ne porte plus du tout.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/smothered-whisper.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Murmure Funeste",
 		"race": "Mort-Vivant",
 		"card_type": "Enchantement",
@@ -4524,54 +3834,6 @@
 			"Infiltration",
 			"Fusion"
 		],
-		"triggers": []
-	},
-	{
-		"name": "Onde de Jouvence",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 4,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Restaure 5 points de vie à un serviteur ciblé que vous contrôlez ; il gagne aussi +0/+2 de façon permanente.",
-		"flavor": "La jouvence ne rajeunit personne. Elle rend juste un peu plus difficile d'en finir.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/fountain-of-renewal.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "Onde de la Source Tarie",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Commune",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Votre héros regagne 4 points de vie.",
-		"flavor": "La source ne coule plus depuis longtemps. Elle se souvient encore de couler.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/wave-of-the-dried-spring.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "Onde du Cataclysme",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Légendaire",
-		"cost": 6,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Inflige 2 points de dégâts à tous les serviteurs en jeu. Si un serviteur que votre adversaire contrôle meurt à cette vague, recommence.",
-		"flavor": "La première onde n'est jamais la dernière. Elle ne s'arrête que quand plus rien ne peut tomber.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/cataclysmic-wave.jpg",
-		"keywords": [],
 		"triggers": []
 	},
 	{
@@ -4771,38 +4033,6 @@
 		"triggers": []
 	},
 	{
-		"name": "Poids de la Pierre Ancienne",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Un serviteur ciblé que votre adversaire contrôle perd -1/-1 de façon permanente.",
-		"flavor": "Elle ne pèse sur personne en particulier. Elle pèse sur tout ce qu'elle touche.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/weight-of-ancient-stone.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "Poigne des Strates",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Commune",
-		"cost": 2,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Gèle un serviteur ciblé que votre adversaire contrôle un tour.\\nSi vous contrôlez 3 ressources différentes, deux tours à la place.",
-		"flavor": "La poigne ne serre pas fort. Elle serre juste aussi longtemps qu'on lui en donne les moyens.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/icy-grasp.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Poigne du Cimetière",
 		"race": "Mort-Vivant",
 		"card_type": "Incantation",
@@ -4817,24 +4047,6 @@
 		"image_path": "/assets/card_art/undead/grip-of-the-graveyard.jpg",
 		"keywords": [],
 		"triggers": []
-	},
-	{
-		"name": "Porte-Chance Fossilisé",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": "Hybride",
-		"attack": 3,
-		"hp": 4,
-		"effect": "Arrivée : Un serviteur ciblé que vous contrôlez gagne MOISSON jusqu'à la fin du tour.",
-		"flavor": "Il n'a jamais porté chance à personne. Mais on continue d'y croire.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/fossilized-luckbearer.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
 	},
 	{
 		"name": "Porte-Étendard Aldrénien",
@@ -4867,58 +4079,6 @@
 		"flavor": "Le bouclier a des marques de griffes gagnées à défendre les dernières fermes d'Eorthal. Il ne les compte plus.",
 		"charges": null,
 		"image_path": "/assets/card_art/human/shield-bearer.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "Porteur de Rempart Oublié",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Commune",
-		"cost": 2,
-		"lane": "Arrière",
-		"attack": 2,
-		"hp": 3,
-		"effect": "Arrivée : Un serviteur ciblé que vous contrôlez gagne REMPART jusqu'à la fin du tour.",
-		"flavor": "Il ne construit rien. Il se contente de rappeler comment on tenait, autrefois.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/bearer-of-the-forgotten-wall.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
-		"name": "Porteur de Silex",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": "Avant",
-		"attack": 3,
-		"hp": 2,
-		"effect": "Arrivée : Un serviteur ciblé que vous contrôlez gagne VENIN MORTEL jusqu'à la fin du tour.",
-		"flavor": "Le silex ne coupe plus grand-chose depuis longtemps. Mais son tranchant, lui, n'a rien oublié.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/flintbearer.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
-		"name": "Porteuse de Cendres",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Épique",
-		"cost": 5,
-		"lane": "Avant",
-		"attack": 4,
-		"hp": 5,
-		"effect": "Tant que ce serviteur est en jeu, l'Exécution des serviteurs que vous contrôlez se déclenche une fois de plus.",
-		"flavor": "Chaque exécution laisse des cendres. Elle veille juste à ce qu'il y en ait deux fois plus.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/ashbearer.jpg",
 		"keywords": [],
 		"triggers": []
 	},
@@ -4958,22 +4118,6 @@
 			"Assaut",
 			"Venin mortel"
 		],
-		"triggers": []
-	},
-	{
-		"name": "Poussière du Temps",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Commune",
-		"cost": 2,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Piochez 2 cartes.",
-		"flavor": "Chaque grain contient un instant qui a déjà eu lieu, quelque part, avant.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/dust-of-time.jpg",
-		"keywords": [],
 		"triggers": []
 	},
 	{
@@ -5107,22 +4251,6 @@
 		]
 	},
 	{
-		"name": "Rappel du Grand Rite",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Épique",
-		"cost": 6,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Réactive tous les déclencheurs d'un serviteur ciblé que vous contrôlez, quel que soit son coût.",
-		"flavor": "Le grand rite ne se rappelle jamais à moitié. Il rejoue tout, depuis le début.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/recall-of-the-great-rite.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Ravageur des Flammes",
 		"race": "Demon",
 		"card_type": "Serviteur",
@@ -5159,24 +4287,6 @@
 		],
 		"triggers": [
 			"OnDeathRage"
-		]
-	},
-	{
-		"name": "Reflet Trouble",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Épique",
-		"cost": 3,
-		"lane": "Hybride",
-		"attack": 5,
-		"hp": 3,
-		"effect": "Arrivée : Devient une copie exacte d'un serviteur ciblé, le vôtre ou celui de votre adversaire, de coût 5 ou moins.",
-		"flavor": "Le miroir ne ment pas. Il choisit juste ce qu'il te montre.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/distorted-reflection.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
 		]
 	},
 	{
@@ -5258,22 +4368,6 @@
 		"flavor": "Un sang pour un autre. L'échange est rarement équitable, sauf pour toi, cette fois.",
 		"charges": null,
 		"image_path": "/assets/card_art/demon/blood-rite.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "Rite des Veines Mêlées",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Inflige 2 points de dégâts à un serviteur ciblé ennemi.\\nÉvolutif.",
-		"flavor": "Le rite est ancien. Ce qui coule dedans dépend entièrement de ce qu'on y a versé.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/rite-of-forgotten-venom.jpg",
 		"keywords": [],
 		"triggers": []
 	},
@@ -5368,24 +4462,6 @@
 		]
 	},
 	{
-		"name": "Rituel de la Chambre Scellée",
-		"race": "",
-		"card_type": "Rituel",
-		"rarity": "Épique",
-		"cost": 5,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Éveil : Ajoute une Pierre Volcanique à votre main.",
-		"flavor": "La chambre reste fermée. Ce qu'elle laisse filtrer suffit amplement.",
-		"charges": 2,
-		"image_path": "/assets/card_art/artefact/rite-of-the-sealed-chamber.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnAwaken"
-		]
-	},
-	{
 		"name": "Rituel de la Digestion",
 		"race": "Abomination",
 		"card_type": "Rituel",
@@ -5422,24 +4498,6 @@
 		]
 	},
 	{
-		"name": "Rituel de la Fracture Lente",
-		"race": "",
-		"card_type": "Rituel",
-		"rarity": "Épique",
-		"cost": 6,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Éveil : Un serviteur ciblé que votre adversaire contrôle perd -2/-2 de façon permanente.",
-		"flavor": "La fracture n'apparaît jamais d'un coup. Elle s'installe, patiente, jusqu'à tout affaiblir.",
-		"charges": 2,
-		"image_path": "/assets/card_art/artefact/rite-of-the-slow-fracture.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnAwaken"
-		]
-	},
-	{
 		"name": "Rituel de la Terreur",
 		"race": "Demon",
 		"card_type": "Rituel",
@@ -5470,24 +4528,6 @@
 		"flavor": "Le cercle ne ferme jamais complètement. C'est voulu.",
 		"charges": 2,
 		"image_path": "/assets/card_art/undead/resurection-ritual.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnAwaken"
-		]
-	},
-	{
-		"name": "Rituel des Strates Sans Fin",
-		"race": "",
-		"card_type": "Rituel",
-		"rarity": "Légendaire",
-		"cost": 7,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Éveil : Réactive tous les déclencheurs d'un serviteur ciblé que vous contrôlez, quel que soit son coût.",
-		"flavor": "Sous chaque strate, une autre. Le rituel ne s'arrête jamais d'en creuser une de plus.",
-		"charges": 2,
-		"image_path": "/assets/card_art/artefact/rite-of-endless-strata.jpg",
 		"keywords": [],
 		"triggers": [
 			"OnAwaken"
@@ -5583,24 +4623,6 @@
 		"keywords": [],
 		"triggers": [
 			"OnAwaken"
-		]
-	},
-	{
-		"name": "Rituel du Socle",
-		"race": "",
-		"card_type": "Rituel",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Fondation : Vous récupérez 3 points de vie.",
-		"flavor": "Le socle ne porte plus rien. Il rend un peu de ce qu'on dépose encore dessus.",
-		"charges": 3,
-		"image_path": "/assets/card_art/artefact/rite-of-the-rusted-seal.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnResourcePlayed"
 		]
 	},
 	{
@@ -5733,40 +4755,6 @@
 		"triggers": []
 	},
 	{
-		"name": "Sceau de l'Infiltration",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 2,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Un serviteur ciblé que vous contrôlez gagne INFILTRATION jusqu'à la fin du tour.",
-		"flavor": "Certains sceaux n'ouvrent pas de portes. Ils en font oublier l'existence.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/seal-of-infiltration.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "Sceau de la Rancœur Ancienne",
-		"race": "",
-		"card_type": "Enchantement",
-		"rarity": "Rare",
-		"cost": 4,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Carnage : Un serviteur ciblé que votre adversaire contrôle perd -1/-0 jusqu'à la fin du tour.",
-		"flavor": "Chaque mort ravive une rancune que le sceau n'a jamais appris à laisser reposer.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/seal-of-ancient-resentment.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnCarnage"
-		]
-	},
-	{
 		"name": "Sceau de Préservation",
 		"race": "Demon",
 		"card_type": "Enchantement",
@@ -5801,38 +4789,6 @@
 		"triggers": [
 			"OnGrief"
 		]
-	},
-	{
-		"name": "Sceau du Silence Oublié",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 2,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Réduit au silence un serviteur ciblé que votre adversaire contrôle.",
-		"flavor": "Certains sceaux ne scellent pas des portes. Ils scellent des voix.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/seal-of-forgotten-silence.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "Sceau Muet Définitif",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Épique",
-		"cost": 5,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Réduit au silence un serviteur ciblé que votre adversaire contrôle, de façon permanente.",
-		"flavor": "Certains sceaux se dissipent avec le temps. Celui-ci n'a jamais appris à se dissiper.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/final-silent-seal.jpg",
-		"keywords": [],
-		"triggers": []
 	},
 	{
 		"name": "Second Regard",
@@ -5909,24 +4865,6 @@
 		"triggers": [
 			"OnAttack"
 		]
-	},
-	{
-		"name": "Sentinelle de Basalte",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Commune",
-		"cost": 2,
-		"lane": "Arrière",
-		"attack": 1,
-		"hp": 4,
-		"effect": "REMPART",
-		"flavor": "Elle ne bouge plus depuis des siècles. Ça ne veut pas dire qu'elle a cédé.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/basalt-sentinel.jpg",
-		"keywords": [
-			"Rempart"
-		],
-		"triggers": []
 	},
 	{
 		"name": "Sentinelle des Remparts d'Aldrenia",
@@ -6022,22 +4960,6 @@
 		]
 	},
 	{
-		"name": "Siphon de Basalte",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Inflige 3 dégâts à un serviteur ciblé que votre adversaire contrôle. Votre héros regagne 3 points de vie.",
-		"flavor": "La pierre prend la force des vaincus, et la rend à qui l'a invoquée.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/basalt-siphon.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Soldat Dreamarien de la Foi",
 		"race": "Humain",
 		"card_type": "Serviteur",
@@ -6108,22 +5030,6 @@
 		"triggers": []
 	},
 	{
-		"name": "Souffle du Cairn",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Tous les serviteurs que vous contrôlez gagnent +1/+0 jusqu'à la fin du tour.",
-		"flavor": "Un souffle ancien traverse les pierres empilées, et pour un instant, tout se redresse.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/breath-of-the-cairn.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Souffle du Charnier",
 		"race": "Mort-Vivant",
 		"card_type": "Incantation",
@@ -6156,42 +5062,6 @@
 		"triggers": []
 	},
 	{
-		"name": "Stèle de la Première Pierre",
-		"race": "",
-		"card_type": "Enchantement",
-		"rarity": "Rare",
-		"cost": 3,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Présence : Le premier serviteur invoqué chaque tour gagne +0/+1 de façon permanente.",
-		"flavor": "La première pierre posée porte toutes les autres. Celle-ci s'en souvient à chaque fois.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/stele-of-the-first-stone.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnSummon"
-		]
-	},
-	{
-		"name": "Strate Instable",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Commune",
-		"cost": 2,
-		"lane": "Avant",
-		"attack": 3,
-		"hp": 1,
-		"effect": "Fondation : Inflige 1 point de dégâts à chaque serviteur que votre adversaire contrôle.",
-		"flavor": "Chaque couche qu'on dépose dessus la fait craquer un peu plus fort.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/dustveil.jpg",
-		"keywords": [],
-		"triggers": [
-			"OnResourcePlayed"
-		]
-	},
-	{
 		"name": "Stratège Royal d'Aldrenia",
 		"race": "Humain",
 		"card_type": "Serviteur",
@@ -6204,22 +5074,6 @@
 		"flavor": "Il n'a jamais levé une épée. Il a redessiné trois fois la carte de Mydaria avant le petit-déjeuner.",
 		"charges": null,
 		"image_path": "/assets/card_art/human/royal-strategist.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "Suaire de Givre",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Épique",
-		"cost": 4,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Gèle tous les serviteurs que votre adversaire contrôle en rangée Avant un tour.",
-		"flavor": "Le suaire ne recouvre pas les morts. Il recouvre ceux qui allaient bouger.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/frost-shroud.jpg",
 		"keywords": [],
 		"triggers": []
 	},
@@ -6441,42 +5295,6 @@
 		"triggers": []
 	},
 	{
-		"name": "Urne Scellée",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Commune",
-		"cost": 2,
-		"lane": "Arrière",
-		"attack": 2,
-		"hp": 3,
-		"effect": "Dernier Souffle : Ajoute un Éclat de Mémoire à votre main.",
-		"flavor": "Elle contenait un nom. Le nom s'est perdu. Ce qu'il en reste tient encore debout.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/sealed-urn.jpg",
-		"keywords": [],
-		"triggers": [
-			"DEATHRATTLE"
-		]
-	},
-	{
-		"name": "Usurpateur",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Épique",
-		"cost": 3,
-		"lane": "Hybride",
-		"attack": 6,
-		"hp": 3,
-		"effect": "Arrivée : Devient une copie exacte d'un serviteur ciblé que votre adversaire contrôle, quel que soit son coût.",
-		"flavor": "Il ne demande jamais la permission de devenir quelqu'un d'autre.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/the-usurper.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
-	},
-	{
 		"name": "Vague de Corruption",
 		"race": "Demon",
 		"card_type": "Incantation",
@@ -6548,38 +5366,6 @@
 		]
 	},
 	{
-		"name": "Veine de Mana Fossile",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 2,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Gagnez 2 points de mana ce tour-ci (perdus au tour suivant s'ils ne sont pas dépensés).",
-		"flavor": "Une veine ancienne, tarie depuis longtemps, qui laisse encore échapper un peu de sa force.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/fossil-mana-vein.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
-		"name": "Verdict des Strates",
-		"race": "",
-		"card_type": "Incantation",
-		"rarity": "Rare",
-		"cost": 4,
-		"lane": null,
-		"attack": 0,
-		"hp": 0,
-		"effect": "Inflige 2 points de dégâts à un serviteur ciblé que votre adversaire contrôle, plus 1 point par ressource différente que vous contrôlez.",
-		"flavor": "Le verdict ne se discute pas. Il s'alourdit simplement de tout ce qu'on a empilé avant lui.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/dust-verdict.jpg",
-		"keywords": [],
-		"triggers": []
-	},
-	{
 		"name": "Vétéran Skeldarien des Marches",
 		"race": "Humain",
 		"card_type": "Serviteur",
@@ -6648,24 +5434,6 @@
 		"image_path": "/assets/card_art/human/arrow-volley.jpg",
 		"keywords": [],
 		"triggers": []
-	},
-	{
-		"name": "Voleur de Dépôts",
-		"race": "",
-		"card_type": "Serviteur",
-		"rarity": "Rare",
-		"cost": 2,
-		"lane": "Hybride",
-		"attack": 3,
-		"hp": 2,
-		"effect": "Arrivée : Si votre adversaire contrôle 2 ressources différentes ou plus, piochez 1 carte.",
-		"flavor": "Il ne vole pas ce qu'on porte. Il vole ce qu'on a pris la peine de mettre de côté.",
-		"charges": null,
-		"image_path": "/assets/card_art/artefact/face-thief.jpg",
-		"keywords": [],
-		"triggers": [
-			"ONPLAY"
-		]
 	},
 	{
 		"name": "Vortex des Âmes",

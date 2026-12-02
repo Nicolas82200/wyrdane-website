@@ -20,7 +20,7 @@ export const TRIGGERS: TriggerInfo[] = [
 		name: "Sacrifice",
 		description: "Sacrifie un ou plusieurs serviteurs en coût supplémentaire.",
 	},
-	{ name: "Exécution", description: "Déclenché quand ce serviteur tue un ennemi en attaquant." },
+	{ name: "Exécution", description: "Déclenché quand ce serviteur tue un serviteur ennemi au combat, qu'il attaque ou qu'il se défende." },
 	{ name: "Carnage", description: "Déclenché quand un serviteur ennemi meurt." },
 	{ name: "Attaque", description: "Déclenché quand ce serviteur attaque." },
 	{
