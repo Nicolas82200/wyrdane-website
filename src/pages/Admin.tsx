@@ -19,6 +19,8 @@ const Admin = () => {
 	const [error, setError] = useState("");
 	const [wishlistInput, setWishlistInput] = useState("");
 	const [savingWishlist, setSavingWishlist] = useState(false);
+	const [granting, setGranting] = useState(false);
+	const [grantResult, setGrantResult] = useState("");
 
 	function load() {
 		api
@@ -47,6 +49,24 @@ const Admin = () => {
 			setError("Impossible de mettre à jour le nombre de wishlists.");
 		} finally {
 			setSavingWishlist(false);
+		}
+	}
+
+	// Débloque la collection complète sur le compte admin connecté, et sur lui
+	// seul (la route ignore tout id envoyé par le client). Sert à jouer en
+	// playtest avec les cartes d'une race qui vient d'être ajoutée sans
+	// attendre les packs. Rejouable sans rien retirer.
+	async function grantAllCards() {
+		setGranting(true);
+		setGrantResult("");
+		try {
+			const res = await api.post<{ cards: number }>("/api/admin/grant-all-cards");
+			setGrantResult(`${res.data.cards} cartes débloquées sur ton compte.`);
+		} catch (err) {
+			console.error(err);
+			setGrantResult("Déblocage impossible.");
+		} finally {
+			setGranting(false);
 		}
 	}
 
@@ -110,6 +130,13 @@ const Admin = () => {
 				<button type="button" className="btn" onClick={() => navigate("/admin/card-stats")}>
 					Statistiques des cartes
 				</button>
+
+				<hr className="admin-sep" />
+
+				<button type="button" className="btn" onClick={grantAllCards} disabled={granting}>
+					{granting ? "Déblocage..." : "Débloquer toute la collection"}
+				</button>
+				{grantResult && <p className="admin-status">{grantResult}</p>}
 
 				<hr className="admin-sep" />
 
