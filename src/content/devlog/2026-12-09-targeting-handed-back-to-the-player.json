@@ -1,0 +1,299 @@
+{
+	"date": "2026-12-09",
+	"title": {
+		"fr": "Devlog 15 : le ciblage rendu au joueur, la musique du jeu, et un pack qui comptait mal",
+		"en": "Devlog 15: targeting handed back to the player, the game's music, and a pack that miscounted"
+	},
+	"lede": {
+		"fr": "Cette entrée couvre les deux semaines écoulées depuis le Devlog 14 (2026-11-25). Au programme : une carte qui ne vous laissait jamais choisir sa cible et qui le fait enfin, Frappe Coordonnée dont vous désignez maintenant les deux attaquants, dix-sept cartes dont la limite « 1 fois par tour » a été revue une par une, un pack de récompense qui n'affichait que quatre cartes, les cosmétiques qui se mettent d'accord en partie réseau, une IA qui suit enfin sa courbe de mana, cinq musiques nouvelles, et un menu principal qui ne se remplit plus sous vos yeux.",
+		"en": "This entry covers the two weeks since Devlog 14 (2026-11-25). On the menu: a card that never let you pick its target and finally does, Coordinated Strike where you now choose both attackers, seventeen cards whose once-per-turn limit was reviewed one by one, a reward pack that only showed four cards, cosmetics that agree with each other in network play, an AI that finally follows its mana curve, five new music tracks, and a main menu that no longer fills in before your eyes."
+	},
+	"stats": {
+		"fr": [
+			{ "value": "332", "label": "cartes relues pour trouver celles qui ne laissaient jamais choisir leur cible" },
+			{ "value": "15", "label": "cartes portent une limite « 1 fois par tour », et chacune le dit maintenant sur son texte" },
+			{ "value": "24", "label": "cartes-ressource dans le deck de l'IA au lieu de 15, pour qu'elle suive sa courbe de mana" },
+			{ "value": "5", "label": "musiques nouvelles : menu, partie, victoire, défaite et écrans d'attente" }
+		],
+		"en": [
+			{ "value": "332", "label": "cards reviewed to find the ones that never let you pick their target" },
+			{ "value": "15", "label": "cards carry a once-per-turn limit, and every one of them now says so on its text" },
+			{ "value": "24", "label": "resource cards in the AI deck instead of 15, so it can follow its mana curve" },
+			{ "value": "5", "label": "new music tracks: menu, match, victory, defeat and waiting screens" }
+		]
+	},
+	"sections": {
+		"fr": [
+			{
+				"heading": "Le propriétaire d'une carte choisit toujours sa cible",
+				"paragraphs": [
+					"C'est le plus gros morceau de ces deux semaines, et il part d'une carte qui mentait sans le savoir. Charognard Putride est un 3/1 dont le texte annonce « Dernier Souffle : Infection à un serviteur ciblé ennemi ». Un 3/1 meurt presque toujours en défense, donc pendant le tour adverse. Or le choix de la cible ne vous était proposé que pendant votre propre tour, et jamais en partie en réseau : partout ailleurs, la cible était tirée au sort. Cette carte ne vous a donc quasiment jamais laissé choisir, malgré ce qu'elle promet. Même constat pour les bonus de Pacte à cible désignée de Croc de Braise et du Faucheur des Abysses, dès que la partie passait en réseau.",
+					"Les 332 cartes ont été relues pour savoir d'où venait le défaut. Les cartes étaient saines, les 38 qui demandent une cible sont cohérentes : le problème était dans le moteur du jeu. Désormais vous décidez toujours, même hors de votre tour.",
+					"Trois règles encadrent ça. Un ciblage qui s'ouvre pendant le tour adverse ne coupe plus le tour de l'adversaire : l'IA rendait la main au milieu de sa résolution dès que vous réfléchissiez plus de 30 secondes, et plus de 6 secondes en tutoriel. Vous avez ensuite 30 secondes pour choisir, après quoi l'effet se résout tout seul sur un choix de repli, parce que c'était jusqu'ici le seul moment du jeu capable d'attendre indéfiniment, ce qui devenait franchement dangereux maintenant qu'il peut s'ouvrir pendant le tour de l'autre.",
+					"Et pendant que l'un choisit, l'autre voit la carte concernée à l'écran au lieu d'un jeu figé sans explication."
+				]
+			},
+			{
+				"heading": "Frappe Coordonnée ne choisissait pas vraiment",
+				"paragraphs": [
+					"Même sujet, autre carte. Frappe Coordonnée fait attaquer deux serviteurs Humains alliés, et la carte prenait en réalité les deux premiers posés. Vous désignez maintenant vous-même vos deux attaquants, puis la cible ennemie.",
+					"La sélection se fait au moment où vous jouez la carte : les candidats sont surlignés, ceux déjà retenus passent d'un cran plus clair, et le clic droit annule tout comme n'importe quel ciblage. La carte n'est pas encore payée à ce moment-là, c'est exactement pourquoi la sélection vit là. N'importe quel serviteur Humain allié est éligible, y compris un qui vient d'être posé ou qui a déjà attaqué : l'attaque est offerte par le sort et ne consomme pas la sienne. Et quand il n'y a pas plus de candidats que de places, deux Humains ou moins en jeu, le jeu ne vous fait pas cliquer pour rien et prend tout le monde."
+				]
+			},
+			{
+				"heading": "Les limites « 1 fois par tour », revues carte par carte",
+				"paragraphs": [
+					"Dix-sept cartes portaient une limite « 1 fois par tour », souvent avec des jumelles d'autres races qui ne la portaient pas. Le critère retenu : la limite n'a de sens que sur un effet qui s'accumule, avantage de cartes, rampe de mana, invocation récurrente. Sur un effet qui ne s'accumule pas, elle ne protège rien.",
+					"Limite retirée sur quatre cartes. Écho des Chutes et Communion Infernale sont des Rituels, leurs 4 charges bornaient déjà le total, et la limite ne servait qu'à étaler ces charges sur quatre tours minimum : vous retrouvez le choix de tout dépenser sur un tour. Symbiose Infernale, qui vole 1 PV, et Symbiose Cadavérique, qui pose une Infection de 2 tours, ne génèrent aucun avantage de cartes, et Sceau du Répit fait déjà « Deuil : +1 PV » sans limite depuis toujours.",
+					"Deux incohérences corrigées dans l'autre sens. Fosse Écarlate invoquait une Larve 2/1 en Renfort sans limite alors que ses deux jumelles d'autres races, Fosse Commune et Nid Débordant, l'ont. Architecte de la Horde, un serviteur à 3 manas, invoquait le même jeton Rampant que Fosse Commune à chaque Renfort, sans condition ni limite, là où l'enchantement exige 3 Morts-Vivants en jeu et une seule fois par tour. Enfin, Jachère, Monument aux Morts et Mur de Lances Skeldarien appliquaient la limite sans la mentionner dans leur texte, et les deux premiers invoquent 2 serviteurs par déclenchement : il y avait de quoi se tromper sur ce qu'on achetait. Au total, 15 cartes portent désormais la limite, et chacune la dit."
+				]
+			},
+			{
+				"heading": "Un pack de récompense qui n'affichait que quatre cartes",
+				"paragraphs": [
+					"Un pack gagné en récompense de quête montrait 4 cartes au lieu de 5. Les 44 cartes Abomination renommées la semaine précédente n'étaient pas encore connues du serveur sous leur nouveau nom, et le jeu écartait de la révélation celle qu'il ne reconnaissait pas, sans rien dire.",
+					"Rien n'a été perdu : la carte était bien attribuée au compte, et elle réapparaît dans la collection. Le renommage a été répercuté côté serveur dans la foulée. Un effet de bord a été trouvé au passage, et il était plus gênant : le deck de départ Abomination référençait 8 anciens noms, donc 8 cartes auraient manqué au deck offert aux nouveaux comptes."
+				]
+			},
+			{
+				"heading": "Les quêtes disent lesquelles ont bougé",
+				"paragraphs": [
+					"Chaque onglet de famille du menu Quêtes, Quotidien, Hebdo, Mensuel, Uniques et Nouveaux joueurs, porte désormais la même pastille ronde rouge que le bouton Quêtes du dock, avec le nombre de récompenses réclamables de sa propre famille. Avant, seul le bouton du dock portait un total : une fois dans la vue, il fallait ouvrir les cinq onglets pour trouver laquelle avait une quête accomplie.",
+					"L'écran de fin de partie, lui, ne liste plus les quêtes quotidiennes en vrac, mais uniquement celles que la partie qui vient de se terminer a fait avancer, toutes familles confondues, avec le gain exact à droite. Une partie avec un deck Démon ne montre donc plus « Jouer 10 Mort-Vivant », qui n'a pas bougé. Les quêtes y sont affichées avec exactement la même carte que dans le menu Quêtes : même liseré selon l'état, même icône, même ligne de progression et de récompense. Et un vrai bug est tombé en chemin : cet écran affichait toujours la progression d'avant la partie, parce qu'il lisait les quêtes avant que le résultat du match ne soit enregistré."
+				],
+				"images": [
+					{
+						"src": "/devlog/2026-12-09/quetes.png",
+						"alt": "Le menu Quêtes et ses cinq onglets de famille.",
+						"caption": "Le menu Quêtes et ses cinq onglets de famille. Dès qu'une récompense est réclamable, l'onglet concerné porte sa propre pastille rouge, au lieu du seul total sur le bouton Quêtes du dock."
+					}
+				]
+			},
+			{
+				"heading": "Les cosmétiques en partie réseau",
+				"paragraphs": [
+					"Rien ne disait ce qui devait se passer quand deux joueurs arrivent avec des cosmétiques différents. Deux règles sont posées. Le plateau du joueur qui commence est imposé aux deux camps, donc les deux joueurs voient la même table. Les dos de carte, eux, restent propres à chacun : chaque joueur voit les deux dos différents en même temps, le sien et celui de l'adversaire.",
+					"Avant, la pioche et la main adverses affichaient le dos par défaut, non teinté, et le cimetière adverse affichait notre dos sur ses défausses face cachée. Quatre endroits portent désormais le dos de l'adversaire : sa pioche, sa main, la carte en vol de ses animations de pioche et de défausse, et les défausses face cachée de son cimetière.",
+					"L'Arène n'est volontairement pas concernée : à huit joueurs, la notion de « joueur qui commence » n'a pas le même sens. Et une conséquence est assumée : si les plateaux passent un jour à la vente, un plateau acheté ne sera visible que dans la moitié des parties environ."
+				]
+			},
+			{
+				"heading": "L'IA ne suivait pas sa courbe de mana",
+				"paragraphs": [
+					"Avec une seule pioche et une seule pose de ressource par tour, l'IA restait bloquée à deux ou trois ressources passé le tour 5, et ne jouait donc jamais le haut de sa courbe.",
+					"Son deck passe de 15 à 24 cartes-ressource, soit 37 % du deck au lieu de 27 %, et sa main de départ contient au moins 2 cartes-ressource. Une ouverture sans ressource la laissait sans mana plusieurs tours d'affilée, et elle ne s'en remettait pas."
+				]
+			},
+			{
+				"heading": "La musique",
+				"paragraphs": [
+					"Les deux pistes de taverne sont remplacées. « The Travel » au menu principal, « Mydaria » en partie, et deux thèmes de fin de partie déclenchés à l'affichage de l'écran de fin, « Victory Song » pour le gagnant et « Defeat Song » pour le perdant. En 1v1 uniquement : l'Arène garde sa musique de bataille. « The Waiting Bell » accompagne les écrans d'attente, le chargement au lancement et l'enchaînement entre partie trouvée et présentation face-à-face.",
+					"Tous les changements de musique passent par un fondu croisé plutôt qu'une coupure franche. La musique d'attente laisse donc place en douceur au thème du menu, puis à celui de la partie."
+				]
+			},
+			{
+				"heading": "Le menu ne se remplit plus sous vos yeux",
+				"paragraphs": [
+					"L'écran de chargement du lancement ne disparaît plus dès les premières réponses du serveur. Le menu principal est désormais construit derrière lui, et l'écran ne s'efface qu'une fois le menu complet : profil, monnaie, niveau, quêtes, amis, actualités, decks. Fini le menu qui s'affiche avec ses encarts vides se remplissant sous vos yeux.",
+					"Si le serveur traîne, le comportement est inchangé : au-delà de 20 secondes, le menu s'ouvre quand même."
+				]
+			},
+			{
+				"heading": "La boutique et le carrousel de packs",
+				"paragraphs": [
+					"La bordure d'accent colorée autour de chaque vignette de pack a disparu, dans la boutique comme à l'ouverture d'un pack et dans la personnalisation. Les modèles de packs ne tournent plus sur eux-mêmes, et ils occupent donc un peu mieux leur cadre. Les vignettes latérales sont agrandies et désaturées, seul le pack centré portant ses couleurs, la désaturation s'animant avec la rotation du carrousel. Leur espacement est devenu uniforme, là où un trou visiblement plus large restait aux deux extrémités.",
+					"L'onglet « Dos de cartes » reçoit une nouvelle mise en page : une grande vignette de mise en avant avec un badge « Nouveauté » à gauche, quatre dos en grille à droite, et les dos supplémentaires en rangées de quatre en dessous. Le dos mis en avant est pour l'instant l'améthyste."
+				],
+				"images": [
+					{
+						"src": "/devlog/2026-12-09/carrousel-packs.png",
+						"alt": "Le carrousel de packs de la Boutique.",
+						"caption": "Seul le pack centré garde ses couleurs. Les vignettes latérales sont agrandies et désaturées, la bordure d'accent a disparu, et l'espacement est le même d'un bout à l'autre du carrousel."
+					}
+				]
+			},
+			{
+				"heading": "Une carte explique enfin son propre type",
+				"paragraphs": [
+					"Au survol, une carte affiche désormais un panneau expliquant ce qu'est son type, Serviteur, Incantation, Rituel, Enchantement ou Ressource, au même titre que ses mots-clés. Le nom du type se lisait déjà sur la carte, médaillon en haut à gauche et étiquette au clic droit, mais sa règle n'était écrite nulle part : qu'un Rituel consomme une charge à chaque déclenchement réel, ou qu'une carte-ressource quitte définitivement la partie une fois jouée.",
+					"Le panneau porte l'icône du médaillon de la carte, rangée pour un serviteur et type sinon, pour se rattacher visuellement à ce qu'il explique.",
+					"Dans la même passe, deux corrections sur les infobulles d'une carte en main : elles démarraient par-dessus la carte agrandie au lieu d'à côté, et le trait blanc qui reliait la carte à son aperçu a été supprimé."
+				],
+				"images": [
+					{
+						"src": "/devlog/2026-12-09/tooltip-type-carte.png",
+						"alt": "Le panneau de type affiché au survol d'une carte.",
+						"caption": "Le panneau « Serviteur », à gauche, au même titre que ceux des mots-clés et du déclencheur de la carte. Il porte l'icône du médaillon de rangée, celle qui se lit en haut à gauche de la carte elle-même."
+					}
+				]
+			},
+			{
+				"heading": "Les derniers bleus de l'interface",
+				"paragraphs": [
+					"La popup de confirmation de sortie affichait un carré blanc opaque par-dessus le bouton « Annuler ». Corrigé, et pour toutes les popups du même genre d'un coup. Les bleus résiduels sont par ailleurs remplacés par la palette or et brun : en-tête d'infobulle des mots-clés partagés, liseré de l'actualité mise en avant, étiquette « Steam » de la liste d'amis, coût dans le panneau de composition de deck, pastille de coût des cartes Enchantement.",
+					"Restent volontairement bleus le Gel, teinte et particules, la surbrillance de cible alliée face au rouge ennemi, le palier Diamant, et les cosmétiques « plateau Givre » et « dos de carte Violet », que vous choisissez vous-même.",
+					"Les deux popups du deck builder, modifications non sauvegardées en quittant et deck sauvegardé mais injouable, avaient leur propre habillage : voile plus clair, panneau moins sombre, liseré différent, pas de titre, et des boutons sans hiérarchie. Elles passent maintenant par l'habillage commun et gagnent un titre, « Sauvegarder » devenant le bouton doré pendant que « Quitter sans sauvegarder » reste secondaire : l'action qui perd du travail n'est jamais la dorée. Enfin, le panneau « Deck sélectionné » de l'écran de choix du mode présentait l'illustration du deck rognée pour remplir toute la hauteur ; elle est maintenant montrée entière, comme la bannière des tuiles de la liste des decks."
+				],
+				"images": [
+					{
+						"src": "/devlog/2026-12-09/deck-selectionne.png",
+						"alt": "Le panneau Deck sélectionné sur l'écran de choix du mode.",
+						"caption": "L'illustration du deck est montrée entière, au ratio des illustrations de carte, au lieu d'être rognée pour remplir le panneau."
+					}
+				]
+			},
+			{
+				"heading": "Le site compagnon rattrape le jeu",
+				"paragraphs": [
+					"Le site portait encore plusieurs états antérieurs de l'habillage du jeu. Le bleu a disparu : ses boutons étaient encore au bleu nuit de l'ancien thème, remplacé depuis par du brun doré côté jeu, et ils reprennent aussi la police et la bordure des boutons du jeu. Dans le deck builder web, tous les libellés denses, badges, lignes de deck, barre de filtres et panneau de statistiques, passent à la police adoptée dans le jeu pour la même raison : les polices de titre deviennent illisibles à cette taille.",
+					"Une ligne de deck montre désormais les deux coûts d'une carte, générique et part verrouillée sur le pool de race, au lieu de leur seule somme. La carte du site rattrape trois changements du jeu : la bulle de coût de race porte le chiffre et l'icône de la ressource de sa race, la pastille de mana générique se décale pour accompagner cet allongement, et la race s'écrit sur la carte, sous la description, dans le même cadre doré que le nom. La sélection du deck devient une grille de tuiles comme dans le jeu, avec une bannière faite des illustrations des cartes-ressource du deck, un liseré à la couleur de la race dominante, le nom sur deux lignes et le compte de cartes vert ou rouge selon le minimum de 50. Les logos de ressource, qui ne s'affichaient pas dans la bulle de coût et laissaient un carré de couleur à leur place, sont réparés.",
+					"Les devlogs acceptent par ailleurs des captures d'écran, avec une légende sous l'image, et cette page a été élargie pour qu'une capture de jeu y soit lisible. Celui que vous lisez est le premier à en porter plusieurs.",
+					"Et le Journal d'Aldrenia saute enfin à ses marque-pages. Cliquer un marque-page feuilletait jusqu'à la cible page par page : revenir au début d'un tome depuis sa fin prenait une dizaine de secondes pendant lesquelles on ne pouvait rien lire. Le saut est maintenant quasi immédiat, environ une demi-seconde sur le tome III au lieu de 7 à 11, et on voit toujours une page se tourner. Dans la même foulée, la couverture du livre ne se pose plus un tiers de seconde après le bloc de pages : elle est prête avant l'ouverture."
+				]
+			},
+			{
+				"heading": "La suite",
+				"paragraphs": [
+					"Le ciblage, les cosmétiques de partie et les règles de pose se sont tous les trois révélés corrects en solo et incomplets en réseau. Les trois sont corrigés, mais ce qui manque toujours est la vérification d'ensemble, et elle ne s'automatise pas : une partie complète entre deux vrais comptes Steam. C'est la même case à cocher qu'attendent l'Arène en réseau et l'invitation directe entre amis.",
+					"Du côté de la bêta, la liste n'a pas bougé : les vingt-et-un succès à saisir côté Steam, la boutique à finir de brancher pour de vrai, et ce test à deux comptes."
+				]
+			}
+		],
+		"en": [
+			{
+				"heading": "A card's owner always picks its target",
+				"paragraphs": [
+					"This is the biggest piece of these two weeks, and it starts with a card that was lying without knowing it. Putrid Scavenger is a 3/1 whose text reads « Deathrattle: Infection on a targeted enemy minion ». A 3/1 almost always dies while defending, so during the opponent's turn. And yet the target choice was only offered to you during your own turn, and never in network play: everywhere else, the target was picked at random. So that card has almost never let you choose, despite what it promises. Same story for the targeted Pact bonuses on Embermaw and Abyss Reaper as soon as the match was played over the network.",
+					"All 332 cards were reviewed to find where the fault was. The cards were fine, and the 38 that ask for a target are consistent: the problem was in the game engine. From now on you always decide, even outside your own turn.",
+					"Three rules frame that. A targeting prompt opening during the opponent's turn no longer cuts their turn short: the AI used to hand the turn back in the middle of its own resolution as soon as you thought for more than 30 seconds, and more than 6 seconds in the tutorial. You then have 30 seconds to choose, after which the effect resolves on its own with a fallback choice, because this was until now the only moment in the game able to wait forever, which became genuinely dangerous once it can open during someone else's turn.",
+					"And while one player is choosing, the other sees the card in question on screen instead of a frozen game with no explanation."
+				]
+			},
+			{
+				"heading": "Coordinated Strike was not really choosing",
+				"paragraphs": [
+					"Same subject, different card. Coordinated Strike makes two allied Human minions attack, and the card was in fact taking the first two you had played. You now pick both attackers yourself, then the enemy target.",
+					"The selection happens as you play the card: candidates are highlighted, the ones already picked go one shade lighter, and right-click cancels everything like any other targeting. The card has not been paid for yet at that point, which is exactly why the selection lives there. Any allied Human minion is eligible, including one just played or one that has already attacked: the attack is granted by the spell and does not consume its own. And when there are no more candidates than slots, two Humans or fewer in play, the game does not make you click for nothing and takes everyone."
+				]
+			},
+			{
+				"heading": "Once-per-turn limits, reviewed card by card",
+				"paragraphs": [
+					"Seventeen cards carried a once-per-turn limit, often with twins in other races that did not carry it. The rule applied: the limit only makes sense on an effect that accumulates, card advantage, mana ramp, recurring summons. On an effect that does not accumulate, it protects nothing.",
+					"The limit was removed from four cards. Echo of the Fallen and Infernal Communion are Rituals, their 4 charges already capped the total, and the limit only served to spread those charges over four turns minimum: you get back the choice to spend everything in one turn. Infernal Symbiosis, which steals 1 HP, and Cadaverous Symbiosis, which applies a 2-turn Infection, generate no card advantage at all, and Seal of Respite has always had « Mourning: +1 HP » with no limit.",
+					"Two inconsistencies were fixed the other way. Crimson Pit summoned a 2/1 Larva on Reinforcement with no limit, while its two twins in other races, Mass Grave and Overflowing Nest, both have one. Horde Architect, a 3-mana minion, summoned the same 1/1 Crawler as Mass Grave on every Reinforcement, with no condition and no limit, where the enchantment requires 3 Undead in play and only once per turn. Finally, Fallow Ground, Monument to the Dead and Skeldaran Spear Wall applied the limit without mentioning it in their text, and the first two summon 2 minions per trigger: there was room to be wrong about what you were buying. In total, 15 cards now carry the limit, and every one of them says so."
+				]
+			},
+			{
+				"heading": "A reward pack that only showed four cards",
+				"paragraphs": [
+					"A pack earned as a quest reward was showing 4 cards instead of 5. The 44 Abomination cards renamed the week before were not yet known to the server under their new name, and the game silently dropped from the reveal the one it could not recognise.",
+					"Nothing was lost: the card was properly granted to the account, and it shows up in the collection. The rename was pushed to the server right after. A side effect turned up along the way, and it was the more annoying one: the Abomination starter deck referenced 8 old names, so 8 cards would have been missing from the deck handed to new accounts."
+				]
+			},
+			{
+				"heading": "Quests now tell you which ones moved",
+				"paragraphs": [
+					"Each family tab in the Quests menu, Daily, Weekly, Monthly, Unique and New players, now carries the same round red badge as the Quests button in the dock, with the number of claimable rewards in its own family. Before, only the dock button carried a total: once inside the view, you had to open all five tabs to find which one had a finished quest.",
+					"The end-of-match screen no longer lists daily quests in bulk, but only the ones the match that just ended actually advanced, across all families, with the exact gain on the right. A match with a Demon deck no longer shows « Play 10 Undead », which did not move. Quests are displayed there with exactly the same card as in the Quests menu: same border colour per state, same icon, same progress and reward line. And a real bug fell out along the way: that screen always showed the progress from before the match, because it read the quests before the result was recorded."
+				],
+				"images": [
+					{
+						"src": "/devlog/2026-12-09/quetes.png",
+						"alt": "The Quests menu and its five family tabs.",
+						"caption": "The Quests menu and its five family tabs. As soon as a reward is claimable, the tab holding it carries its own red badge, instead of only the total on the dock button."
+					}
+				]
+			},
+			{
+				"heading": "Cosmetics in network play",
+				"paragraphs": [
+					"Nothing said what should happen when two players show up with different cosmetics. Two rules are now set. The board of the player who goes first is applied to both sides, so both players see the same table. Card backs, on the other hand, stay personal: each player sees both backs at once, their own and the opponent's.",
+					"Before, the opponent's deck and hand showed the default, untinted back, and their graveyard showed our back on its face-down discards. Four places now carry the opponent's back: their deck, their hand, the flying card in their draw and discard animations, and the face-down discards in their graveyard.",
+					"The Arena is deliberately left out: with eight players, « who goes first » does not mean the same thing. And one consequence is accepted: if boards ever go on sale, a board you bought will only be visible in about half your matches."
+				]
+			},
+			{
+				"heading": "The AI was not following its mana curve",
+				"paragraphs": [
+					"With a single draw and a single resource played per turn, the AI stayed stuck at two or three resources past turn 5, and therefore never played the top of its curve.",
+					"Its deck goes from 15 to 24 resource cards, 37 % of the deck instead of 27 %, and its opening hand now holds at least 2 resource cards. An opening with no resource left it without mana for several turns in a row, and it never recovered."
+				]
+			},
+			{
+				"heading": "The music",
+				"paragraphs": [
+					"The two tavern tracks are gone. « The Travel » in the main menu, « Mydaria » in a match, and two end-of-match themes triggered as the end screen appears, « Victory Song » for the winner and « Defeat Song » for the loser. In 1v1 only: the Arena keeps its battle music. « The Waiting Bell » plays over the waiting screens, the loading screen at launch and the stretch between match found and the face-to-face presentation.",
+					"Every music change now goes through a crossfade rather than a hard cut. The waiting track hands over gently to the menu theme, then to the match theme."
+				]
+			},
+			{
+				"heading": "The menu no longer fills in before your eyes",
+				"paragraphs": [
+					"The loading screen at launch no longer disappears on the server's first answers. The main menu is now built behind it, and the screen only clears once the menu is complete: profile, currency, level, quests, friends, news, decks. No more menu showing up with empty panels filling in while you watch.",
+					"If the server drags, the behaviour is unchanged: past 20 seconds, the menu opens anyway."
+				]
+			},
+			{
+				"heading": "The shop and the pack carousel",
+				"paragraphs": [
+					"The coloured accent border around each pack thumbnail is gone, in the shop as well as in pack opening and customisation. Pack models no longer spin on themselves, so they sit a little better inside their frame. Side thumbnails are larger and desaturated, only the centred pack keeping its colours, with the desaturation animating along with the carousel rotation. Their spacing is now even, where a visibly wider gap used to sit at both ends.",
+					"The « Card backs » tab gets a new layout: one large featured thumbnail with a « New » badge on the left, four backs in a grid on the right, and any extra backs in rows of four below. The featured back is the amethyst one for now."
+				],
+				"images": [
+					{
+						"src": "/devlog/2026-12-09/carrousel-packs.png",
+						"alt": "The pack carousel in the Shop.",
+						"caption": "Only the centred pack keeps its colours. Side thumbnails are larger and desaturated, the accent border is gone, and the spacing is the same from one end of the carousel to the other."
+					}
+				]
+			},
+			{
+				"heading": "A card finally explains its own type",
+				"paragraphs": [
+					"On hover, a card now shows a panel explaining what its type is, Minion, Instant, Ritual, Enchantment or Resource, just like it does for its keywords. The name of the type could already be read on the card, the medallion in the top left and the label on right-click, but its rule was written nowhere: that a Ritual spends a charge on every real trigger, or that a resource card leaves the match for good once played.",
+					"The panel carries the card's medallion icon, the row icon for a minion and the type icon otherwise, so it visually attaches to what it explains.",
+					"In the same pass, two fixes to the tooltips of a card in hand: they used to start on top of the enlarged card instead of beside it, and the white line linking the card to its preview has been removed."
+				],
+				"images": [
+					{
+						"src": "/devlog/2026-12-09/tooltip-type-carte.png",
+						"alt": "The type panel shown when hovering a card.",
+						"caption": "The « Minion » panel, on the left, sitting alongside the keyword and trigger panels. It carries the row medallion icon, the one you read in the top left of the card itself."
+					}
+				]
+			},
+			{
+				"heading": "The last blues in the interface",
+				"paragraphs": [
+					"The quit confirmation popup was drawing an opaque white square over the « Cancel » button. Fixed, and for every popup of that kind at once. The remaining blues are replaced by the gold and brown palette: the tooltip header for shared keywords, the border on the featured news item, the « Steam » tag in the friends list, the cost in the deck composition panel, and the cost badge on Enchantment cards.",
+					"Deliberately still blue: Freeze, tint and particles, the allied target highlight against the enemy red, the Diamond tier, and the « Frost board » and « Purple card back » cosmetics, which you pick yourself.",
+					"The two deck builder popups, unsaved changes on exit and deck saved but unplayable, had their own styling: lighter veil, less dark panel, different border, no title, and bare buttons with no hierarchy. They now go through the shared styling and gain a title, with « Save » becoming the gold button while « Quit without saving » stays secondary: the action that loses work is never the gold one. Finally, the « Selected deck » panel on the mode screen was cropping the deck artwork to fill the full height; it is now shown whole, like the banner on the deck list tiles."
+				],
+				"images": [
+					{
+						"src": "/devlog/2026-12-09/deck-selectionne.png",
+						"alt": "The Selected deck panel on the game mode screen.",
+						"caption": "The deck artwork is shown whole, at the ratio of card artwork, instead of being cropped to fill the panel."
+					}
+				]
+			},
+			{
+				"heading": "The companion site catches up with the game",
+				"paragraphs": [
+					"The site was still carrying several earlier states of the game's look. The blue is gone: its buttons were still on the old theme's navy, replaced since by golden brown in the game, and they now also take the game's button font and border. In the web deck builder, every dense label, badges, deck lines, filter bar and stats panel, moves to the font adopted in the game for the very same reason: title fonts become unreadable at that size.",
+					"A deck line now shows both costs of a card, generic and the part locked to the race pool, instead of only their sum. The site's card catches up with three game changes: the race cost bubble carries the number and the icon of its race resource, the generic mana badge shifts to follow that widening, and the race is written on the card, under the description, in the same gold frame as the name. Deck selection becomes a grid of tiles like in the game, with a banner made of the deck's resource card artwork, a border in the dominant race colour, the name on two lines, and the card count in green or red against the minimum of 50. The resource logos, which were not showing in the cost bubble and left a coloured square in their place, are fixed.",
+					"Devlogs also accept screenshots now, with a caption under the image, and this page was widened so a game capture is readable on it. The one you are reading is the first to carry several.",
+					"And the Journal of Aldrenia finally jumps to its bookmarks. Clicking a bookmark used to page all the way to the target: getting back to the start of a volume from its end took about ten seconds, during which nothing could be read. The jump is now nearly instant, about half a second on volume III instead of 7 to 11, and you still see one page turn. In the same go, the book cover no longer lands a third of a second after the block of pages: it is ready before the book opens."
+				]
+			},
+			{
+				"heading": "What is next",
+				"paragraphs": [
+					"Targeting, match cosmetics and the rules for playing a card all turned out correct in solo and incomplete over the network. All three are fixed, but what is still missing is the overall check, and it does not automate: a full match between two real Steam accounts. It is the same box that networked Arena and direct friend invites are waiting on.",
+					"On the beta side, the list has not moved: the twenty-one achievements to enter on Steam, the shop to finish wiring for real, and that two-account test."
+				]
+			}
+		]
+	}
+}
