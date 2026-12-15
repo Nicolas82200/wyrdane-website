@@ -236,11 +236,13 @@
 		"lane": "Arrière",
 		"attack": 2,
 		"hp": 3,
-		"effect": "Renfort : Invoque un Rampant 1/1.\n1 fois par tour.",
+		"effect": "HORDE\nRenfort : Invoque un Rampant 1/1.\n1 fois par tour.",
 		"flavor": "Il ne construit pas d'armée. Il la sécrète.",
 		"charges": null,
 		"image_path": "/assets/card_art/undead/horde-architect.jpg",
-		"keywords": [],
+		"keywords": [
+			"Horde"
+		],
 		"triggers": [
 			"OnSummon"
 		]
@@ -2541,11 +2543,13 @@
 		"lane": "Hybride",
 		"attack": 1,
 		"hp": 1,
-		"effect": "Arrivée : Invoque 2 Rampants 1/1.",
+		"effect": "HORDE\nArrivée : Invoque 2 Rampants 1/1.",
 		"flavor": "Un seul ne fait pas peur. Mais il n'est jamais seul.",
 		"charges": null,
 		"image_path": "/assets/card_art/undead/minor-horde.jpg",
-		"keywords": [],
+		"keywords": [
+			"Horde"
+		],
 		"triggers": [
 			"ONPLAY"
 		]
@@ -2611,13 +2615,13 @@
 		"lane": null,
 		"attack": 0,
 		"hp": 0,
-		"effect": "Quand un serviteur Mort-Vivant allié attaque, il inflige 1 point de dégât aux serviteurs adjacents à la cible.",
+		"effect": "Renfort : Le serviteur Mort-Vivant allié qui arrive acquiert HORDE de façon permanente.",
 		"flavor": "On ne l'a pas sculpté. On l'a trouvé ainsi, debout, au milieu des ruines.",
 		"charges": null,
 		"image_path": "/assets/card_art/undead/idol-of-the-apocalypse.jpg",
 		"keywords": [],
 		"triggers": [
-			"OnResonance"
+			"OnSummon"
 		]
 	},
 	{
@@ -4241,11 +4245,13 @@
 		"lane": "Avant",
 		"attack": 1,
 		"hp": 1,
-		"effect": "Dernier Souffle : Invoque un Zombie 1/1 sous votre contrôle.",
+		"effect": "HORDE\nDernier Souffle : Invoque un Zombie 1/1 sous votre contrôle.",
 		"flavor": "Il ne sait plus pourquoi il avance. Il avance, c'est tout.",
 		"charges": null,
 		"image_path": "/assets/card_art/undead/decaying-crawler.jpg",
-		"keywords": [],
+		"keywords": [
+			"Horde"
+		],
 		"triggers": [
 			"DEATHRATTLE"
 		]
@@ -4988,12 +4994,13 @@
 		"lane": "Avant",
 		"attack": 4,
 		"hp": 3,
-		"effect": "REVENANT",
+		"effect": "REVENANT, HORDE",
 		"flavor": "La mort lui a appris ce que la guerre ne lui avait pas enseigné : la patience.",
 		"charges": null,
 		"image_path": "/assets/card_art/undead/reanimated-soldier.jpg",
 		"keywords": [
-			"Revenant"
+			"Revenant",
+			"Horde"
 		],
 		"triggers": []
 	},

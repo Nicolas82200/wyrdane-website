@@ -61,7 +61,9 @@
 	},
 	"Architecte de la Horde": {
 		"path": "res://resources/cards/undead/horde-architect.tres",
-		"keywords": []
+		"keywords": [
+			"Horde"
+		]
 	},
 	"Architecte du Pacte": {
 		"path": "res://resources/cards/demon/pact-architect.tres",
@@ -679,7 +681,9 @@
 	},
 	"Horde Mineure": {
 		"path": "res://resources/cards/undead/minor-horde.tres",
-		"keywords": []
+		"keywords": [
+			"Horde"
+		]
 	},
 	"Hurlement Écarlate": {
 		"path": "res://resources/cards/demon/crimson-wail.tres",
@@ -1134,7 +1138,9 @@
 	},
 	"Rampant en Décomposition": {
 		"path": "res://resources/cards/undead/decaying-crawler.tres",
-		"keywords": []
+		"keywords": [
+			"Horde"
+		]
 	},
 	"Ravageur des Flammes": {
 		"path": "res://resources/cards/demon/inferno-ravager.tres",
@@ -1324,7 +1330,8 @@
 	"Soldat Réanimé": {
 		"path": "res://resources/cards/undead/reanimated-soldier.tres",
 		"keywords": [
-			"Revenant"
+			"Revenant",
+			"Horde"
 		]
 	},
 	"Sommeil Rongeur": {
