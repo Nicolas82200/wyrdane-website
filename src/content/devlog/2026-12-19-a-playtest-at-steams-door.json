@@ -1,0 +1,281 @@
+{
+	"date": "2026-12-19",
+	"title": {
+		"fr": "Devlog 16 : un playtest chez Steam, une Horde qui fait vraiment horde, et des jetons qui mentaient",
+		"en": "Devlog 16: a playtest at Steam's door, a Horde that finally hordes, and tokens that lied"
+	},
+	"lede": {
+		"fr": "Cette entrée couvre les dix jours écoulés depuis le Devlog 15 (2026-12-09). Au programme : une version de playtest déposée sur Steam et en attente de validation, le mot-clé HORDE refondu en archétype et une passe d'équilibrage sur les decks Mort-Vivant et Abomination, le Deuil des jetons tranché deux fois de suite, trois cartes qui ne s'étaient jamais déclenchées depuis leur création, le bouton Jouer qui porte désormais la recherche de partie, des codes de deck quinze fois plus courts, et un gel de partie corrigé en fin de tour.",
+		"en": "This entry covers the ten days since Devlog 15 (2026-12-09). On the menu: a playtest build uploaded to Steam and awaiting review, the HORDE keyword reworked into an archetype plus a balance pass on the Undead and Abomination decks, Mourning and tokens ruled on twice over, three cards that had never once triggered since they were made, the Play button now carrying matchmaking, deck codes fifteen times shorter, and an end-of-turn freeze fixed."
+	},
+	"stats": {
+		"fr": [
+			{ "value": "3", "label": "cartes qui ne s'étaient jamais déclenchées depuis leur création, désormais fonctionnelles" },
+			{ "value": "4", "label": "cartes seulement s'excluent du Deuil sur mort de jeton, au lieu de les exclure toutes" },
+			{ "value": "250", "label": "caractères pour un code de deck de 60 cartes, contre 3800 auparavant" },
+			{ "value": "1343", "label": "tests automatisés, tous verts" }
+		],
+		"en": [
+			{ "value": "3", "label": "cards that had never triggered since the day they were made, now working" },
+			{ "value": "4", "label": "cards only opt out of Mourning on a token's death, instead of excluding every token" },
+			{ "value": "250", "label": "characters for a 60 card deck code, down from 3800" },
+			{ "value": "1343", "label": "automated tests, all green" }
+		]
+	},
+	"sections": {
+		"fr": [
+			{
+				"heading": "Le playtest est entre les mains de Steam",
+				"paragraphs": [
+					"Wyrdane aura bientôt une version de playtest sur Steam, distincte du jeu en boutique, pour être mise entre les mains de testeurs avant l'ouverture de la bêta.",
+					"La version est déposée et elle fonctionne. Elle attend maintenant la validation de Steam : toute nouvelle application y est testée par Valve avant d'être mise en ligne, et ce délai ne dépend plus de moi. Il n'y a donc pas encore de date à annoncer, seulement une version prête et une file d'attente.",
+					"Y arriver a pris le plus clair de ces dix jours. Publier sur Steam tient d'un empilement de réglages qui ne se trompent jamais bruyamment : quand l'un d'eux est faux, le jeu ne dit rien, il se contente de mal se comporter. Plusieurs se sont révélés faux l'un après l'autre, le dernier en date coupant la connexion au serveur de progression. Tous sont corrigés, et la version déposée tourne de bout en bout.",
+					"Ce qu'elle contient est arrêté : elle n'ajoute rien, elle retire ce qui n'est pas prêt à être jugé. La personnalisation et l'onglet « Dos de cartes » de la Boutique sont grisés, avec une infobulle « Non disponible durant le playtest » au survol, et la vitrine de nouveautés de l'accueil est masquée. La boutique de packs, elle, reste entièrement ouverte."
+				]
+			},
+			{
+				"heading": "HORDE, de palier racial à mot-clé d'archétype",
+				"paragraphs": [
+					"HORDE donnait +1/+0 au porteur tant que vous contrôliez trois Morts-Vivants ou plus. Sur un deck Mort-Vivant, cette condition était remplie quasiment en permanence : le mot-clé ne demandait rien et ne récompensait rien, c'était un +1/+0 déguisé.",
+					"Il donne maintenant +1/+1 par autre serviteur allié portant HORDE en jeu. Un seul serviteur HORDE n'est plus rien du tout, trois ensemble valent le détour, et le bonus s'écroule quand la horde se fait balayer. Le mot-clé devient un archétype à construire au lieu d'une case cochée d'office.",
+					"Encore fallait-il avoir de quoi l'empiler. HORDE a donc été ajouté à Horde Mineure, Rampant en Décomposition, Architecte de la Horde et Soldat Réanimé, ainsi qu'au jeton Rampant, donc aux deux que Horde Mineure invoque et à ceux d'Éclat de Putréfaction, de Fosse Commune et de Tombeau Ambulant.",
+					"Idole de l'Apocalypse a été refaite dans la foulée : au lieu de dégâts de zone sur Résonance, elle accorde désormais HORDE de façon permanente à chaque serviteur Mort-Vivant allié qui arrive en jeu. Un enchantement légendaire qui transforme le deck entier en horde, ce que son nom promettait déjà."
+				]
+			},
+			{
+				"heading": "Passe d'équilibrage avant le playtest",
+				"paragraphs": [
+					"Les decks Mort-Vivant et Abomination ont été repris carte par carte dans la foulée de la refonte HORDE. L'intention est la même partout : récompenser l'accumulation plutôt que la limiter.",
+					"Côté Mort-Vivant, Monument aux Morts invoque un Rampant 1/1 à chaque Deuil sans limite par tour, au lieu de deux Morts-Vivants aléatoires une fois par tour. Architecte de la Horde perd lui aussi sa limite par tour et coûte 5. Arrivée de Masse invoque 2 Zombies Mineurs 2/2 au lieu d'un Mort-Vivant aléatoire. Et toutes les invocations Mort-Vivant portent désormais HORDE : le jeton Zombie et le Cadavre Errant ne l'avaient pas, ce qui les excluait de l'archétype qu'ils sont censés nourrir.",
+					"Médecin de la Peste ne tire plus au hasard : son Éveil ressuscite le dernier Mort-Vivant allié mort, à 1 point de vie, et dans sa rangée. Il affichait au passage l'illustration de l'Émissaire de la Peste, c'est corrigé. Milicien Eorthalien du Bourg invoque pour sa part un Conscrit Eorthalien 1/2, un nouveau jeton, au lieu d'un Éclaireur Ostranien Rapide emprunté à une autre carte.",
+					"Côté Abomination, Autel Aveugle passe épique et coûte 5, Jachère n'invoque plus qu'une seule Abomination mais jusqu'à coût 5, et Rituel du Fil Tendu repasse rare : son Deuil fait muter les Abominations adjacentes au mort au lieu d'un allié au hasard. La position du mort compte enfin."
+				]
+			},
+			{
+				"heading": "Le Deuil et les jetons, tranché deux fois",
+				"paragraphs": [
+					"Un jeton, c'est le Rampant qu'invoque une Fosse Commune, le Zombie que laisse une Infection. Ce sont des créatures de circonstance : elles ne comptent pas comme des cartes jouées, et elles ne vont pas au cimetière.",
+					"Le problème : un Deuil qui ramène « le dernier serviteur mort » allait le chercher dans un cimetière où le jeton ne se trouvait pas. Il ressuscitait donc à sa place une vraie carte morte plus tôt dans la partie, en consommant une charge de Rituel à chaque jeton sacrifié. D'autres cartes relevaient le jeton lui-même, indéfiniment.",
+					"Le premier réflexe a été de fermer le Deuil à tous les jetons. C'était trop large, et c'est revenu : la mort d'un jeton déclenche bien le Deuil, comme elle compte déjà pour NÉCROPHAGE, Carnage et Dévoration. Un jeton mort est un corps comme un autre, et seize cartes qui se fichent de l'identité du mort, celles qui piochent, frappent le héros, mutent ou invoquent, perdaient un déclenchement parfaitement légitime pour un problème qui n'en concernait que quatre.",
+					"Ces quatre-là s'excluent une par une, et elles le disent sur leur texte par un « Deuil (hors jetons) : » : Grand Rituel du Pacte, Grand Rituel Nécrotique, Cimetière Vivant et Rituel de l'Éclipse. Un Rituel ainsi marqué ne dépense aucune charge sur la mort d'un jeton."
+				]
+			},
+			{
+				"heading": "Trois cartes ne se déclenchaient jamais",
+				"paragraphs": [
+					"Trouvées en passant sur le Deuil : Sceau du Répit, Mémorial des Héros et Serment du Sang ne se sont jamais déclenchés, depuis toujours. Les trois posent une condition sur l'identité du serviteur qui vient de mourir, sa race ou sa légendarité, et cette identité était perdue au moment de vérifier la condition, qui tombait donc systématiquement à faux.",
+					"Elles fonctionnent maintenant. Si vous aviez l'impression que le Sceau du Répit ne vous rendait jamais rien, ce n'était pas une impression."
+				]
+			},
+			{
+				"heading": "Les infobulles de carte, la suite",
+				"paragraphs": [
+					"Le panneau de type présenté dans le Devlog 15 a reçu sa deuxième passe, et la pile d'infobulles avec lui. Une pile ne dépasse plus la hauteur de la carte qu'elle décrit : au delà, elle repart en colonnes à côté, autant que nécessaire, au lieu de filer vers le haut et le bas de l'écran.",
+					"Le panneau de type quitte la pile pour se poser à gauche de la carte, à la hauteur du médaillon qu'il explique, et s'il n'y tient pas il revient en tête de pile plutôt que de recouvrir l'illustration. Il dit maintenant ce que la règle générale du type ne peut pas dire : la rangée de pose d'un serviteur, et les charges de départ d'un Rituel à durée. Les textes de type ont été raccourcis dans la foulée, un serviteur n'affichant plus que sa rangée et non la liste des trois possibles.",
+					"Enfin, le petit panneau gris qui s'affichait sous la carte survolée, rappelant sa race et son type, a disparu des quatre écrans qui le posaient : plateau, enchantements, cimetière et deck builder. La race se lit sur le bandeau bas de la carte et le type sur son médaillon ; ce panneau répétait l'information en plein milieu de ce qu'on essayait de lire."
+				]
+			},
+			{
+				"heading": "Le bouton Jouer porte la recherche de partie",
+				"paragraphs": [
+					"Pendant une recherche, le bandeau d'attente vivait en haut à droite de l'écran pendant que le bouton Jouer restait doré et pulsant, comme s'il attendait toujours un clic. Les deux se contredisaient.",
+					"C'est le bouton lui-même qui porte maintenant la recherche : il s'éteint en gris, cesse de pulser, et affiche le mode cherché, le temps écoulé et l'attente moyenne en plus petit dessous. Le bandeau en haut à droite a disparu pour les recherches.",
+					"Et comme c'est là que vous regardez, c'est aussi là qu'on annule : survoler le bouton pendant une recherche le fait passer au rouge et son libellé devient « Annuler ». Le rouge seul ne disait pas ce que le clic allait faire.",
+					"Sur une invitation d'ami, le mode et le temps s'affichent mais pas de moyenne : l'attente ne dépend que de votre ami. Le bandeau, lui, reste en service pour ce qu'il est seul à savoir dire, une recherche qui échoue ou expire, et le décompte « Partie trouvée, début dans N »."
+				]
+			},
+			{
+				"heading": "Les codes de deck, quinze fois plus courts",
+				"paragraphs": [
+					"Partager un deck produisait un code d'environ 3800 caractères pour 60 cartes, que beaucoup de messageries tronquent sans prévenir. Il en fait maintenant environ 250, et les anciens codes restent importables : un code partagé il y a un mois fonctionne toujours.",
+					"Les fenêtres d'import et d'export étaient par ailleurs des boîtes de dialogue système, visuellement étrangères au reste du jeu, et une erreur d'import ouvrait une deuxième fenêtre par dessus la première. Elles reprennent l'habillage commun des popups, et l'erreur s'affiche dans la fenêtre d'import."
+				]
+			},
+			{
+				"heading": "L'ouverture de packs",
+				"paragraphs": [
+					"L'or rendu par une carte en double s'affiche maintenant à côté de la carte au lieu de se poser par dessus son texte, et votre solde d'or, qui attendait le prochain passage au menu pour se mettre à jour, se rafraîchit désormais dès la fin de l'ouverture.",
+					"Le pack reste en place jusqu'à ce que la dernière carte en soit sortie, la plaque sombre derrière lui dans le carrousel a disparu, et le rail de gauche ne se déplie plus au survol sous une fenêtre plein écran.",
+					"Côté images, le pack multirace a enfin sa vraie illustration au lieu de celle d'un pack de race, et la vignette du dos de carte mis en avant dans la Boutique, qui ne s'affichait plus, est de retour."
+				]
+			},
+			{
+				"heading": "La courbe d'expérience s'aplanit",
+				"paragraphs": [
+					"Un niveau coûtait plus cher qu'il n'aurait dû. La courbe a été revue : 50 points d'expérience pour le premier niveau, puis 5 de plus par niveau suivant. Une victoire suffit désormais à atteindre le niveau 2."
+				]
+			},
+			{
+				"heading": "Le réglage « Taille de l'interface » est retiré",
+				"paragraphs": [
+					"Il déformait l'interface, et il la déformait depuis le début. Son plafond avait déjà été abaissé de 130 % à 115 % parce que plusieurs écrans, le deck builder et le menu principal en tête, débordaient de leur cadre. Dans la plage restante, le résultat restait cassé, juste un peu moins.",
+					"Plutôt que de le laisser en place en espérant que personne n'y touche, il a été supprimé. Si vous aviez enregistré une valeur, votre interface revient à 100 % au prochain lancement. Le remettre un jour supposera de reprendre chaque écran un par un, pas de réafficher le curseur."
+				]
+			},
+			{
+				"heading": "Vos récompenses de niveau se trouvent enfin",
+				"paragraphs": [
+					"La liste des paliers de niveau, avec l'or, la carte ou le pack que chacun donne, existait déjà. Elle n'était atteignable que par un clic tombant précisément sur le minuscule libellé de niveau du rail de gauche, sans le moindre indice qu'il était cliquable.",
+					"Un bouton « Récompenses » a été posé à côté de la barre d'expérience de la vue Profil, c'est à dire là où on va quand on veut savoir où en est son niveau. Au passage, les icônes de cette fenêtre étaient des carrés marron de remplacement depuis l'origine : elles utilisent maintenant les visuels du jeu, la pièce d'or, le dos de carte et le pack multirace."
+				]
+			},
+			{
+				"heading": "Les crédits, relus ligne par ligne",
+				"paragraphs": [
+					"Les crédits en jeu ont été entièrement réécrits : six sections couvrant le développement, les cinq musiques, les trois collections d'effets visuels, les six polices de caractères, le moteur et les bibliothèques utilisées, et un remerciement. Le texte ne tenait plus dans son panneau, il défile maintenant.",
+					"Chaque attribution a été relue dans la licence correspondante plutôt que recopiée de mémoire. Toutes celles qui sont exigées sont couvertes. Deux crédits facultatifs restent sans auteur nommé, faute de le connaître, et ils sont laissés en l'état plutôt que devinés."
+				]
+			},
+			{
+				"heading": "Les quêtes de la piste Nouveaux joueurs",
+				"paragraphs": [
+					"Les trois quêtes « Achetez N packs » ne bougeaient jamais : elles comptaient une façon d'acheter que le jeu n'utilise plus depuis que les packs s'achètent en stock puis s'ouvrent un par un. Elles comptent maintenant les packs achetés, quelle que soit la manière.",
+					"La quête « Jouez 1 partie multijoueur » accepte par ailleurs une partie sur invitation d'ami. Seul gagner se truque avec un complice, pas jouer. « Gagnez 5 parties multijoueur » et « Gagnez 1 partie classée » restent réservées aux parties trouvées par la recherche de partie."
+				]
+			},
+			{
+				"heading": "Petits correctifs",
+				"paragraphs": [
+					"Le jeu pouvait geler au moment de choisir les cartes à défausser quand la main dépasse sa limite en fin de tour. Corrigé, c'était le plus grave de la liste. Le décompte de 15 secondes de cette même défausse traçait par ailleurs son liseré doré tout autour de l'écran au lieu d'entourer le bouton Fin du tour.",
+					"Sang Noir ne se déclenchait plus du tout quand les dégâts que le Démon s'inflige étaient annulés, par le Gardien du Pacte Brisé ou par Absolution Écarlate. Ces deux cartes désactivaient donc toute la ligne Sang Noir du camp en plus de protéger le héros. Le déclencheur réagit maintenant même quand les points de vie ne bougent pas.",
+					"Le tour adverse du tutoriel prenait 6 secondes à chaque fois au lieu de deux et demie, même quand l'adversaire avait fini de jouer. La popup du mot-clé FUSION affichait un texte brut à la place du mot « Annuler ». Et les trois boutons du coin inférieur droit du menu, site web, signaler un bug et crédits, portaient un « W » en texte, un drapeau et un i, juste à côté d'un logo Discord qui est un vrai dessin : ils ont maintenant leurs trois icônes au trait, dans la couleur du pied de page.",
+					"Dernière passe enfin sur les pastilles d'attaque et de vie des cartes : carrés un peu plus petits, fonds rouge et vert plus francs, et chiffres passés en blanc pur avec contour noir, comme le nom et la description."
+				]
+			},
+			{
+				"heading": "La suite",
+				"paragraphs": [
+					"Le playtest est désormais hors de mes mains : il sort quand Steam l'aura validé. D'ici là, rien ne sert de pousser une version de plus, et le temps repasse sur le jeu lui-même.",
+					"Derrière, la liste de la bêta n'a pas bougé : les vingt-et-un succès à saisir côté Steam, la boutique à brancher pour de vrai, et toujours cette partie complète entre deux vrais comptes Steam, que rien n'automatise et qui validerait d'un coup le ciblage, l'Arène en réseau et l'invitation entre amis."
+				]
+			}
+		],
+		"en": [
+			{
+				"heading": "The playtest is in Steam's hands",
+				"paragraphs": [
+					"Wyrdane will soon have a playtest build on Steam, separate from the store game, to be put in testers' hands before the beta opens.",
+					"The build is uploaded and it works. It is now waiting on Steam's review: every new application is tested by Valve before it goes live, and that delay is no longer mine to control. So there is no date to announce yet, only a finished build and a queue.",
+					"Getting there took most of these ten days. Shipping on Steam is a stack of settings that never fail loudly: when one of them is wrong the game says nothing, it simply misbehaves. Several turned out to be wrong one after another, the latest cutting the connection to the progression server. All of them are fixed, and the uploaded build runs end to end.",
+					"What it contains is settled: it adds nothing, it removes what is not ready to be judged. Customisation and the Shop's Card backs tab are greyed out, with a Not available during the playtest tooltip on hover, and the new-items showcase on the home screen is hidden. The pack shop stays fully open."
+				]
+			},
+			{
+				"heading": "HORDE, from racial threshold to archetype keyword",
+				"paragraphs": [
+					"HORDE gave its bearer +1/+0 as long as you controlled three or more Undead. On an Undead deck that condition was met almost permanently: the keyword asked for nothing and rewarded nothing, it was a +1/+0 in disguise.",
+					"It now gives +1/+1 per other allied minion with HORDE in play. A lone HORDE minion is nothing at all, three together are worth the trouble, and the bonus collapses when the horde gets swept. The keyword becomes an archetype to build instead of a box ticked by default.",
+					"That still required something to stack. HORDE was therefore added to Lesser Horde, Decomposing Crawler, Horde Architect and Reanimated Soldier, as well as to the Crawler token, and so to the two that Lesser Horde summons and to those of Putrefaction Shard, Mass Grave and Walking Tomb.",
+					"Idol of the Apocalypse was reworked alongside: instead of splash damage on Resonance, it now permanently grants HORDE to every allied Undead minion that enters play. A legendary enchantment that turns the whole deck into a horde, which is what its name promised already."
+				]
+			},
+			{
+				"heading": "A balance pass before the playtest",
+				"paragraphs": [
+					"The Undead and Abomination decks were gone through card by card in the wake of the HORDE rework. The intent is the same throughout: reward stacking rather than cap it.",
+					"On the Undead side, Monument to the Dead summons a 1/1 Crawler on every Mourning with no per-turn limit, instead of two random Undead once per turn. Horde Architect also loses its per-turn limit and costs 5. Mass Arrival summons two 2/2 Lesser Zombies instead of one random Undead. And every Undead summon now carries HORDE: the Zombie token and the Wandering Corpse did not, which excluded them from the very archetype they are meant to feed.",
+					"Plague Doctor no longer draws at random: its Awakening resurrects the last allied Undead to die, at 1 health, and in its own row. It was also showing the Plague Emissary art, which is fixed. Eorthal Town Militiaman now summons a 1/2 Eorthalian Conscript, a new token, instead of a Swift Ostranian Scout borrowed from another card.",
+					"On the Abomination side, Blind Altar becomes epic and costs 5, Fallow Field summons only one Abomination but up to cost 5, and Ritual of the Taut Thread goes back to rare: its Mourning mutates the Abominations adjacent to the dead minion instead of a random ally. Where the dead one stood finally matters."
+				]
+			},
+			{
+				"heading": "Mourning and tokens, ruled on twice",
+				"paragraphs": [
+					"A token is the Crawler a Mass Grave summons, the Zombie an Infection leaves behind. They are creatures of circumstance: they do not count as cards played, and they do not go to the graveyard.",
+					"The problem: a Mourning that brings back the last minion to die went looking for it in a graveyard the token had never entered. It therefore resurrected a real card that had died earlier in the game instead, burning a Ritual charge for every token sacrificed. Other cards raised the token itself, endlessly.",
+					"The first reflex was to close Mourning to all tokens. That was too broad, and it has been reversed: a token's death does trigger Mourning, just as it already counts for SCAVENGER, Carnage and Devouring. A dead token is a body like any other, and sixteen cards that do not care who died, the ones that draw, hit the hero, mutate or summon, were losing a perfectly legitimate trigger over a problem that concerned only four of them.",
+					"Those four opt out one by one, and they say so in their own text with a Mourning (tokens excluded) prefix: Grand Pact Ritual, Grand Necrotic Ritual, Living Cemetery and Ritual of the Eclipse. A Ritual marked this way spends no charge on a token's death."
+				]
+			},
+			{
+				"heading": "Three cards that never triggered at all",
+				"paragraphs": [
+					"Found while working on Mourning: Seal of Respite, Memorial of Heroes and Blood Oath have never triggered, not once, ever. All three place a condition on the identity of the minion that just died, its race or its legendary status, and that identity was already lost by the time the condition was checked, so it always came out false.",
+					"They work now. If you felt Seal of Respite never gave you anything back, that was not a feeling."
+				]
+			},
+			{
+				"heading": "Card tooltips, continued",
+				"paragraphs": [
+					"The card type panel introduced in Devlog 15 got its second pass, and the tooltip stack with it. A stack no longer exceeds the height of the card it describes: beyond that it wraps into columns beside it, as many as needed, instead of running off the top and bottom of the screen.",
+					"The type panel leaves the stack to sit to the left of the card, level with the medallion it explains, and if it does not fit there it returns to the head of the stack rather than covering the art. It now says what the general rule of a type cannot: a minion's row, and the starting charges of a timed Ritual. The type texts were shortened in the same pass, a minion showing only its own row rather than listing all three.",
+					"Finally, the small grey panel that appeared under the hovered card, restating its race and type, is gone from the four screens that drew it: board, enchantments, graveyard and deck builder. The race reads on the card's lower band and the type on its medallion; that panel repeated the information right in the middle of what you were trying to read."
+				]
+			},
+			{
+				"heading": "The Play button carries the search",
+				"paragraphs": [
+					"During a search, the waiting banner lived in the top right of the screen while the Play button stayed gold and pulsing, as if it were still waiting for a click. The two contradicted each other.",
+					"The button itself now carries the search: it goes grey, stops pulsing, and shows the mode being searched, the time elapsed and the average wait in smaller text below. The top-right banner is gone for searches.",
+					"And since that is where you are looking, that is where you cancel: hovering the button during a search turns it red and its label becomes Cancel. Red alone did not say what the click would do.",
+					"On a friend invitation, the mode and the time show but no average: the wait depends entirely on your friend. The banner stays in service for what only it can say, a search that fails or times out, and the Match found, starting in N countdown."
+				]
+			},
+			{
+				"heading": "Deck codes, fifteen times shorter",
+				"paragraphs": [
+					"Sharing a deck produced a code of roughly 3800 characters for 60 cards, which plenty of messaging apps truncate without warning. It is now around 250, and old codes stay importable: a code shared a month ago still works.",
+					"The import and export windows were also native system dialogs, visually foreign to the rest of the game, and an import error opened a second window on top of the first. They now use the game's common popup styling, and the error shows inside the import window."
+				]
+			},
+			{
+				"heading": "Opening packs",
+				"paragraphs": [
+					"The gold a duplicate card refunds now appears beside the card instead of landing on top of its text, and your gold balance, which used to wait for your next trip to the menu, refreshes as soon as the opening ends.",
+					"The pack stays in place until the last card has flown out of it, the dark plate behind it in the carousel is gone, and the left rail no longer expands on hover underneath a fullscreen window.",
+					"On the art side, the multi-race pack finally has its own illustration instead of a single race's, and the featured card back thumbnail in the Shop, which had stopped showing, is back."
+				]
+			},
+			{
+				"heading": "The experience curve flattens",
+				"paragraphs": [
+					"A level cost more than it should have. The curve has been revised: 50 experience for the first level, then 5 more per level after that. One win is now enough to reach level 2."
+				]
+			},
+			{
+				"heading": "The Interface size setting is gone",
+				"paragraphs": [
+					"It distorted the interface, and it had done so from the start. Its ceiling had already been lowered from 130% to 115% because several screens, the deck builder and the main menu chief among them, overflowed their frame. Within what was left, the result was still broken, just slightly less so.",
+					"Rather than leave it in place and hope nobody touched it, it has been removed. If you had saved a value, your interface returns to 100% on the next launch. Bringing it back one day will mean going through every screen one by one, not re-enabling the slider."
+				]
+			},
+			{
+				"heading": "Your level rewards can finally be found",
+				"paragraphs": [
+					"The list of level tiers, with the gold, card or pack each one grants, already existed. It could only be reached by a click landing precisely on the tiny level label in the left rail, with no hint whatsoever that it was clickable.",
+					"A Rewards button now sits next to the experience bar in the Profile view, which is where you go when you want to know where your level stands. The icons in that window had been brown placeholder squares since day one; they now use the game's own art, the gold coin, the card back and the multi-race pack."
+				]
+			},
+			{
+				"heading": "The credits, read line by line",
+				"paragraphs": [
+					"The in-game credits have been rewritten entirely: six sections covering development, the five music tracks, the three visual effect collections, the six typefaces, the engine and libraries used, and a thank-you. The text no longer fitted its panel, so it scrolls now.",
+					"Every attribution was re-read in the matching licence rather than copied from memory. All those that are required are covered. Two optional credits remain without a named author, because the author is not known, and they are left as they are rather than guessed at."
+				]
+			},
+			{
+				"heading": "New player quests",
+				"paragraphs": [
+					"The three Buy N packs quests never moved: they counted a way of buying the game no longer uses, now that packs are bought into stock and opened one at a time. They now count packs bought, however you bought them.",
+					"The Play 1 multiplayer game quest also accepts a game started from a friend invitation. Only winning can be rigged with an accomplice, not playing. Win 5 multiplayer games and Win 1 ranked game stay restricted to games found through matchmaking."
+				]
+			},
+			{
+				"heading": "Smaller fixes",
+				"paragraphs": [
+					"The game could freeze while choosing which cards to discard when your hand is over its limit at end of turn. Fixed, and it was the worst of this list. The 15 second countdown on that same discard also drew its gold outline all the way around the screen instead of around the End turn button.",
+					"Black Blood stopped triggering entirely whenever the damage a Demon deals itself was cancelled, by the Warden of the Broken Pact or by Scarlet Absolution. Those two cards were therefore switching off their side's whole Black Blood line on top of protecting the hero. The trigger now fires even when no health actually moves.",
+					"The tutorial's enemy turn took 6 seconds every time instead of two and a half, even once the opponent had finished playing. The FUSION keyword popup showed raw text where the word Cancel belonged. And the three buttons in the bottom right of the menu, website, report a bug and credits, carried a W in text, a flag and an i, right next to a Discord logo that is a real drawing: they now have three line icons of their own, in the footer colour.",
+					"A last pass, finally, on the attack and health badges on cards: slightly smaller squares, bolder red and green fills, and the digits in pure white with a black outline, like the name and the description."
+				]
+			},
+			{
+				"heading": "What's next",
+				"paragraphs": [
+					"The playtest is out of my hands now: it ships when Steam has approved it. Until then there is no point pushing another build, and the time goes back into the game itself.",
+					"Behind it, the beta list has not moved: the twenty-one achievements to enter on Steam's side, the shop to wire up for real, and still that one full game between two real Steam accounts, which nothing automates and which would validate targeting, networked Arena and friend invitations all at once."
+				]
+			}
+		]
+	}
+}
