@@ -649,11 +649,16 @@
    plein, d'ou 80% de texte en trop et des pages coupees net en bas).
    Les coefficients ci-dessous sont cales pour redonner EXACTEMENT les tailles
    de bureau actuelles sur une page de 552.5px — a recalculer en bloc si le
-   corps de texte doit changer, jamais un seul d'entre eux isolement. */
+   corps de texte doit changer, jamais un seul d'entre eux isolement.
+   Exception assumee (demande utilisateur, 2026-12-22) : le corps seul est
+   passe de 0.03758 a 0.04163, soit 20.76px -> 23px sur la page de
+   reference. Les titres de page, titre de livre, ornement et folio
+   ont chacun leur propre calc() et restent donc inchanges ; seule la lettrine
+   suit (2.6em du corps), ce qui est voulu. */
 .lore-page,
 .lore-book-title {
 	font-family: var(--lore-font-hand);
-	font-size: calc(var(--lore-page-w) * 0.03758);
+	font-size: calc(var(--lore-page-w) * 0.04163);
 	line-height: 1.15;
 	color: var(--lore-ink);
 	/* Ombre renforcée (demande explicite, "tout les textes") : posée ici,
